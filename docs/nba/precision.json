@@ -57,5 +57,40 @@
    "min_child_samples": 500
   },
   "duel": null
+ },
+ "last_night": {
+  "date": "2026-11-28",
+  "top": [
+   {
+    "name": "Shai Gilgeous-Alexander",
+    "prob": 0.9295,
+    "scored": true,
+    "pts": 31
+   },
+   {
+    "name": "Tyrese Maxey",
+    "prob": 0.84,
+    "scored": false,
+    "pts": 17
+   },
+   {
+    "name": "Kevin Durant",
+    "prob": 0.729,
+    "scored": false,
+    "pts": 16
+   },
+   {
+    "name": "Franz Wagner",
+    "prob": 0.6705,
+    "scored": true,
+    "pts": 23
+   },
+   {
+    "name": "Pascal Siakam",
+    "prob": 0.6225,
+    "scored": false,
+    "pts": 14
+   }
+  ]
  }
 }
