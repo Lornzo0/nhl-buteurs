@@ -53,32 +53,32 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-11-27",
+  "date": "2026-11-28",
   "top": [
    {
     "name": "Leon Draisaitl",
-    "prob": 0.455,
+    "prob": 0.45,
+    "scored": true
+   },
+   {
+    "name": "Jack Hughes",
+    "prob": 0.4011,
     "scored": true
    },
    {
     "name": "Kyle Connor",
-    "prob": 0.4462,
+    "prob": 0.3832,
+    "scored": false
+   },
+   {
+    "name": "Macklin Celebrini",
+    "prob": 0.3765,
     "scored": true
    },
    {
-    "name": "Kirill Kaprizov",
-    "prob": 0.4225,
-    "scored": false
-   },
-   {
-    "name": "Tage Thompson",
-    "prob": 0.4204,
-    "scored": false
-   },
-   {
     "name": "Cutter Gauthier",
-    "prob": 0.4177,
-    "scored": false
+    "prob": 0.3759,
+    "scored": true
    }
   ]
  }
