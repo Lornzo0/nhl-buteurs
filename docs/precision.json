@@ -53,31 +53,31 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "top": [
    {
-    "name": "Leon Draisaitl",
-    "prob": 0.45,
-    "scored": true
-   },
-   {
-    "name": "Jack Hughes",
-    "prob": 0.4011,
-    "scored": true
-   },
-   {
-    "name": "Kyle Connor",
-    "prob": 0.3832,
+    "name": "Kirill Kaprizov",
+    "prob": 0.426,
     "scored": false
    },
    {
-    "name": "Macklin Celebrini",
-    "prob": 0.3765,
-    "scored": true
+    "name": "Matt Boldy",
+    "prob": 0.4214,
+    "scored": false
    },
    {
-    "name": "Cutter Gauthier",
-    "prob": 0.3759,
+    "name": "Joel Eriksson Ek",
+    "prob": 0.3468,
+    "scored": false
+   },
+   {
+    "name": "David Pastrnak",
+    "prob": 0.3456,
+    "scored": false
+   },
+   {
+    "name": "Morgan Geekie",
+    "prob": 0.3244,
     "scored": true
    }
   ]
