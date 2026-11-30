@@ -59,37 +59,37 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-11-28",
+  "date": "2026-11-29",
   "top": [
    {
-    "name": "Shai Gilgeous-Alexander",
-    "prob": 0.9295,
+    "name": "Luka Doncic",
+    "prob": 0.9067,
     "scored": true,
-    "pts": 31
+    "pts": 38
    },
    {
-    "name": "Tyrese Maxey",
-    "prob": 0.84,
-    "scored": false,
-    "pts": 17
-   },
-   {
-    "name": "Kevin Durant",
-    "prob": 0.729,
-    "scored": false,
-    "pts": 16
-   },
-   {
-    "name": "Franz Wagner",
-    "prob": 0.6705,
+    "name": "Giannis Antetokounmpo",
+    "prob": 0.8564,
     "scored": true,
-    "pts": 23
+    "pts": 36
    },
    {
-    "name": "Pascal Siakam",
-    "prob": 0.6225,
+    "name": "Jalen Brunson",
+    "prob": 0.8433,
+    "scored": true,
+    "pts": 20
+   },
+   {
+    "name": "Deni Avdija",
+    "prob": 0.8342,
     "scored": false,
-    "pts": 14
+    "pts": 7
+   },
+   {
+    "name": "Victor Wembanyama",
+    "prob": 0.8335,
+    "scored": true,
+    "pts": 40
    }
   ]
  }

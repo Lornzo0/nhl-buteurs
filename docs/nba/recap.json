@@ -1,243 +1,268 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-11-28",
+ "date": "2026-11-29",
  "stage": "update",
  "games": [
   {
+   "away": "MIA",
+   "home": "CLE"
+  },
+  {
+   "away": "LAL",
+   "home": "MEM"
+  },
+  {
+   "away": "BOS",
+   "home": "SAS"
+  },
+  {
+   "away": "PHX",
+   "home": "UTA"
+  },
+  {
    "away": "ORL",
-   "home": "WAS"
+   "home": "DET"
   },
   {
-   "away": "BKN",
-   "home": "CHA"
+   "away": "ATL",
+   "home": "NYK"
   },
   {
-   "away": "IND",
-   "home": "CHI"
+   "away": "DEN",
+   "home": "TOR"
   },
   {
-   "away": "OKC",
-   "home": "MIL"
+   "away": "NOP",
+   "home": "POR"
   },
   {
-   "away": "PHI",
-   "home": "HOU"
+   "away": "LAC",
+   "home": "GSW"
+  },
+  {
+   "away": "MIN",
+   "home": "SAC"
   }
  ],
- "expected": 12.0,
- "actual": 14,
+ "expected": 26.5,
+ "actual": 28,
  "top10": [
   {
-   "name": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "opp": "MIL",
-   "prob": 0.9295,
+   "name": "Luka Doncic",
+   "team": "LAL",
+   "opp": "MEM",
+   "prob": 0.9067,
    "rank": 1,
-   "pts": 31,
+   "pts": 38,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Tyrese Maxey",
-   "team": "PHI",
-   "opp": "HOU",
-   "prob": 0.84,
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "opp": "CLE",
+   "prob": 0.8564,
    "rank": 2,
-   "pts": 17,
-   "hit": false,
+   "pts": 36,
+   "hit": true,
    "mood": null
   },
   {
-   "name": "Kevin Durant",
-   "team": "HOU",
-   "opp": "PHI",
-   "prob": 0.729,
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "opp": "ATL",
+   "prob": 0.8433,
    "rank": 3,
-   "pts": 16,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "NOP",
+   "prob": 0.8342,
+   "rank": 4,
+   "pts": 7,
    "hit": false,
    "mood": null
   },
   {
-   "name": "Franz Wagner",
-   "team": "ORL",
-   "opp": "WAS",
-   "prob": 0.6705,
-   "rank": 4,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "BOS",
+   "prob": 0.8335,
+   "rank": 5,
+   "pts": 40,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Devin Booker",
+   "team": "PHX",
+   "opp": "UTA",
+   "prob": 0.8051,
+   "rank": 6,
    "pts": 23,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Pascal Siakam",
-   "team": "IND",
-   "opp": "CHI",
-   "prob": 0.6225,
-   "rank": 5,
-   "pts": 14,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Brandon Miller",
-   "team": "CHA",
-   "opp": "BKN",
-   "prob": 0.5816,
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "opp": "SAS",
+   "prob": 0.7435,
    "rank": 7,
-   "pts": 4,
-   "hit": false,
+   "pts": 23,
+   "hit": true,
    "mood": null
   },
   {
-   "name": "Alperen Sengun",
-   "team": "HOU",
-   "opp": "PHI",
-   "prob": 0.5411,
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "opp": "TOR",
+   "prob": 0.723,
    "rank": 8,
-   "pts": 21,
+   "pts": 24,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Julius Randle",
-   "team": "BKN",
-   "opp": "CHA",
-   "prob": 0.5374,
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "opp": "DEN",
+   "prob": 0.7222,
    "rank": 9,
-   "pts": 28,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Naz Reid",
-   "team": "CHA",
-   "opp": "BKN",
-   "prob": 0.4803,
-   "rank": 10,
-   "pts": 27,
+   "pts": 41,
    "hit": true,
    "mood": "hot"
   },
   {
-   "name": "Desmond Bane",
-   "team": "ORL",
-   "opp": "WAS",
-   "prob": 0.4065,
-   "rank": 12,
-   "pts": 7,
-   "hit": false,
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "MIA",
+   "prob": 0.7044,
+   "rank": 10,
+   "pts": 27,
+   "hit": true,
    "mood": null
   }
  ],
- "top10_hits": 5,
+ "top10_hits": 9,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Shai Gilgeous-Alexander",
-     "team": "OKC",
-     "prob": 0.9295,
-     "pts": 31,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9067,
+     "pts": 38,
      "scored": true
     }
    ],
-   "prob": 0.9295,
+   "prob": 0.9067,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Shai Gilgeous-Alexander",
-     "team": "OKC",
-     "prob": 0.9295,
-     "pts": 31,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9067,
+     "pts": 38,
      "scored": true
     },
     {
-     "name": "Tyrese Maxey",
-     "team": "PHI",
-     "prob": 0.84,
-     "pts": 17,
-     "scored": false
+     "name": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "prob": 0.8564,
+     "pts": 36,
+     "scored": true
     }
    ],
-   "prob": 0.7808,
-   "passed": false
+   "prob": 0.7765,
+   "passed": true
   },
   "Trio": {
    "players": [
     {
-     "name": "Shai Gilgeous-Alexander",
-     "team": "OKC",
-     "prob": 0.9295,
-     "pts": 31,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9067,
+     "pts": 38,
      "scored": true
     },
     {
-     "name": "Tyrese Maxey",
-     "team": "PHI",
-     "prob": 0.84,
-     "pts": 17,
-     "scored": false
+     "name": "Giannis Antetokounmpo",
+     "team": "MIA",
+     "prob": 0.8564,
+     "pts": 36,
+     "scored": true
     },
     {
-     "name": "Kevin Durant",
-     "team": "HOU",
-     "prob": 0.729,
-     "pts": 16,
-     "scored": false
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "prob": 0.8433,
+     "pts": 20,
+     "scored": true
     }
    ],
-   "prob": 0.5692,
-   "passed": false
+   "prob": 0.6548,
+   "passed": true
   }
  },
  "surprises": [
   {
-   "name": "Kel'el Ware",
-   "team": "MIL",
-   "opp": "OKC",
-   "prob": 0.0253,
-   "rank": 57,
-   "pts": 30,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Tristan da Silva",
-   "team": "ORL",
-   "opp": "WAS",
-   "prob": 0.0782,
-   "rank": 43,
+   "name": "Derik Queen",
+   "team": "NOP",
+   "opp": "POR",
+   "prob": 0.0562,
+   "rank": 95,
    "pts": 22,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Brayden Burries",
-   "team": "MIL",
-   "opp": "OKC",
-   "prob": 0.0856,
-   "rank": 40,
-   "pts": 20,
+   "name": "Jordan Poole",
+   "team": "NOP",
+   "opp": "POR",
+   "prob": 0.083,
+   "rank": 74,
+   "pts": 23,
    "hit": true,
    "mood": "hot"
+  },
+  {
+   "name": "Jarrett Allen",
+   "team": "CLE",
+   "opp": "MIA",
+   "prob": 0.092,
+   "rank": 70,
+   "pts": 21,
+   "hit": true,
+   "mood": null
   }
  ],
  "hot": {
-  "n": 6,
-  "scored": 2,
-  "expected": 0.9
+  "n": 19,
+  "scored": 3,
+  "expected": 1.8
  },
  "cold": {
-  "n": 17,
-  "scored": 1,
-  "expected": 0.7
+  "n": 23,
+  "scored": 0,
+  "expected": 0.4
  },
  "history": [
   {
    "date": "2026-11-28",
    "top10_hits": 5,
+   "solo": true
+  },
+  {
+   "date": "2026-11-29",
+   "top10_hits": 9,
    "solo": true
   }
  ]
