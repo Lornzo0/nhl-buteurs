@@ -1,205 +1,221 @@
 {
- "date": "2026-11-29",
- "stage": "update",
+ "date": "2026-11-30",
+ "stage": "final",
  "games": [
   {
-   "away": "MIN",
-   "home": "CHI"
+   "away": "OTT",
+   "home": "NSH"
   },
   {
-   "away": "VAN",
-   "home": "BOS"
+   "away": "CAR",
+   "home": "NYR"
+  },
+  {
+   "away": "CBJ",
+   "home": "PIT"
+  },
+  {
+   "away": "PHI",
+   "home": "TOR"
+  },
+  {
+   "away": "CHI",
+   "home": "WPG"
+  },
+  {
+   "away": "MTL",
+   "home": "UTA"
   }
  ],
- "expected": 10.5,
- "actual": 9,
+ "expected": 32.3,
+ "actual": 26,
  "top10": [
   {
-   "name": "Kirill Kaprizov",
-   "team": "MIN",
+   "name": "Kyle Connor",
+   "team": "WPG",
    "opp": "CHI",
-   "prob": 0.426,
+   "prob": 0.4464,
    "rank": 1,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Matt Boldy",
-   "team": "MIN",
-   "opp": "CHI",
-   "prob": 0.4214,
+   "name": "Auston Matthews",
+   "team": "TOR",
+   "opp": "PHI",
+   "prob": 0.3625,
    "rank": 2,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Joel Eriksson Ek",
-   "team": "MIN",
-   "opp": "CHI",
-   "prob": 0.3468,
+   "name": "Adam Fantilli",
+   "team": "CBJ",
+   "opp": "PIT",
+   "prob": 0.3514,
    "rank": 3,
    "goals": 0,
    "mood": "hot"
   },
   {
-   "name": "David Pastrnak",
-   "team": "BOS",
-   "opp": "VAN",
-   "prob": 0.3456,
+   "name": "Dylan Guenther",
+   "team": "UTA",
+   "opp": "MTL",
+   "prob": 0.3505,
    "rank": 4,
    "goals": 0,
-   "mood": null
+   "mood": "cold"
   },
   {
-   "name": "Morgan Geekie",
-   "team": "BOS",
-   "opp": "VAN",
-   "prob": 0.3244,
+   "name": "Nick Suzuki",
+   "team": "MTL",
+   "opp": "UTA",
+   "prob": 0.3457,
    "rank": 5,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "JJ Peterka",
-   "team": "BOS",
-   "opp": "VAN",
-   "prob": 0.303,
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "OTT",
+   "prob": 0.3385,
    "rank": 6,
-   "goals": 1,
-   "mood": null
+   "goals": 0,
+   "mood": "cold"
   },
   {
-   "name": "Elias Lindholm",
-   "team": "BOS",
-   "opp": "VAN",
-   "prob": 0.2857,
+   "name": "Cole Caufield",
+   "team": "MTL",
+   "opp": "UTA",
+   "prob": 0.3332,
    "rank": 7,
    "goals": 0,
-   "mood": "hot"
+   "mood": null
   },
   {
-   "name": "Pavel Zacha",
-   "team": "BOS",
-   "opp": "VAN",
-   "prob": 0.2776,
+   "name": "Sebastian Aho",
+   "team": "CAR",
+   "opp": "NYR",
+   "prob": 0.3329,
    "rank": 8,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Blake Coleman",
-   "team": "MIN",
+   "name": "Mark Scheifele",
+   "team": "WPG",
    "opp": "CHI",
-   "prob": 0.2597,
+   "prob": 0.3185,
    "rank": 9,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Casey Mittelstadt",
-   "team": "BOS",
-   "opp": "VAN",
-   "prob": 0.2542,
+   "name": "Dylan Larkin",
+   "team": "MTL",
+   "opp": "UTA",
+   "prob": 0.3119,
    "rank": 10,
    "goals": 0,
    "mood": null
   }
  ],
- "top10_hits": 3,
+ "top10_hits": 1,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Kirill Kaprizov",
-     "team": "MIN",
-     "prob": 0.426,
+     "name": "Kyle Connor",
+     "team": "WPG",
+     "prob": 0.4464,
      "scored": false
     }
    ],
-   "prob": 0.426,
+   "prob": 0.4464,
    "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Kirill Kaprizov",
-     "team": "MIN",
-     "prob": 0.426,
+     "name": "Kyle Connor",
+     "team": "WPG",
+     "prob": 0.4464,
      "scored": false
     },
     {
-     "name": "David Pastrnak",
-     "team": "BOS",
-     "prob": 0.3456,
+     "name": "Auston Matthews",
+     "team": "TOR",
+     "prob": 0.3625,
      "scored": false
     }
    ],
-   "prob": 0.1472,
+   "prob": 0.1618,
    "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Kirill Kaprizov",
-     "team": "MIN",
-     "prob": 0.426,
+     "name": "Kyle Connor",
+     "team": "WPG",
+     "prob": 0.4464,
      "scored": false
     },
     {
-     "name": "David Pastrnak",
-     "team": "BOS",
-     "prob": 0.3456,
+     "name": "Auston Matthews",
+     "team": "TOR",
+     "prob": 0.3625,
      "scored": false
     },
     {
-     "name": "Frank Nazar",
-     "team": "CHI",
-     "prob": 0.2522,
+     "name": "Adam Fantilli",
+     "team": "CBJ",
+     "prob": 0.3514,
      "scored": false
     }
    ],
-   "prob": 0.0371,
+   "prob": 0.0569,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Jonas Brodin",
-   "team": "MIN",
-   "opp": "CHI",
-   "prob": 0.0629,
-   "rank": 56,
+   "name": "Nikolas Matinpalo",
+   "team": "OTT",
+   "opp": "NSH",
+   "prob": 0.0388,
+   "rank": 215,
    "goals": 1,
-   "mood": null
+   "mood": "cold"
   },
   {
-   "name": "Zeev Buium",
-   "team": "VAN",
-   "opp": "BOS",
-   "prob": 0.0866,
-   "rank": 48,
-   "goals": 1,
-   "mood": "hot"
-  },
-  {
-   "name": "Teuvo Teravainen",
+   "name": "Wyatt Kaiser",
    "team": "CHI",
-   "opp": "MIN",
-   "prob": 0.1113,
-   "rank": 39,
-   "goals": 2,
+   "opp": "WPG",
+   "prob": 0.0416,
+   "rank": 210,
+   "goals": 1,
+   "mood": "cold"
+  },
+  {
+   "name": "Samuel Girard",
+   "team": "PIT",
+   "opp": "CBJ",
+   "prob": 0.0632,
+   "rank": 179,
+   "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 10,
-  "scored": 3,
-  "expected": 1.9
+  "n": 24,
+  "scored": 5,
+  "expected": 4.3
  },
  "cold": {
-  "n": 3,
-  "scored": 0,
-  "expected": 0.3
+  "n": 21,
+  "scored": 5,
+  "expected": 3.3
  },
  "history": [
   {
@@ -230,6 +246,11 @@
   {
    "date": "2026-11-29",
    "top10_hits": 3,
+   "solo": false
+  },
+  {
+   "date": "2026-11-30",
+   "top10_hits": 1,
    "solo": false
   }
  ]
