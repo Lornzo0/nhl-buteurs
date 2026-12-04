@@ -59,37 +59,37 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-12-02",
+  "date": "2026-12-03",
   "top": [
    {
-    "name": "Shai Gilgeous-Alexander",
-    "prob": 0.9305,
+    "name": "Giannis Antetokounmpo",
+    "prob": 0.8741,
     "scored": true,
-    "pts": 33
+    "pts": 29
    },
    {
-    "name": "Luka Doncic",
-    "prob": 0.9265,
+    "name": "Donovan Mitchell",
+    "prob": 0.8297,
     "scored": true,
-    "pts": 45
+    "pts": 22
    },
    {
-    "name": "Victor Wembanyama",
-    "prob": 0.9198,
+    "name": "Deni Avdija",
+    "prob": 0.6795,
     "scored": true,
-    "pts": 34
+    "pts": 27
    },
    {
-    "name": "Scottie Barnes",
-    "prob": 0.8407,
+    "name": "Anthony Davis",
+    "prob": 0.5947,
     "scored": false,
-    "pts": null
+    "pts": 19
    },
    {
-    "name": "Jalen Brunson",
-    "prob": 0.8309,
+    "name": "Keyonte George",
+    "prob": 0.5555,
     "scored": false,
-    "pts": 13
+    "pts": 19
    }
   ]
  }
