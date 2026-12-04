@@ -1,29 +1,41 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "stage": "preview",
  "games": [
   {
-   "away": "CGY",
-   "home": "DET"
-  },
-  {
    "away": "FLA",
-   "home": "NYI"
+   "home": "TOR"
   },
   {
-   "away": "VAN",
-   "home": "WSH"
-  },
-  {
-   "away": "SJS",
-   "home": "NJD"
+   "away": "NJD",
+   "home": "OTT"
   },
   {
    "away": "COL",
-   "home": "BOS"
+   "home": "DET"
+  },
+  {
+   "away": "SJS",
+   "home": "NYR"
+  },
+  {
+   "away": "CBJ",
+   "home": "CAR"
+  },
+  {
+   "away": "NYI",
+   "home": "PHI"
+  },
+  {
+   "away": "CHI",
+   "home": "NSH"
   },
   {
    "away": "BUF",
+   "home": "CGY"
+  },
+  {
+   "away": "WSH",
    "home": "EDM"
   },
   {
@@ -31,22 +43,22 @@
    "home": "SEA"
   },
   {
-   "away": "MIN",
-   "home": "ANA"
+   "away": "UTA",
+   "home": "VGK"
   },
   {
-   "away": "VGK",
+   "away": "MIN",
    "home": "LAK"
   }
  ],
- "expected": 49.5,
- "actual": 50,
+ "expected": 65.8,
+ "actual": 63,
  "top10": [
   {
    "name": "Leon Draisaitl",
    "team": "EDM",
-   "opp": "BUF",
-   "prob": 0.4316,
+   "opp": "WSH",
+   "prob": 0.4426,
    "rank": 1,
    "goals": 1,
    "mood": "hot"
@@ -54,72 +66,63 @@
   {
    "name": "Kirill Kaprizov",
    "team": "MIN",
-   "opp": "ANA",
-   "prob": 0.4142,
+   "opp": "LAK",
+   "prob": 0.4177,
    "rank": 2,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Matt Boldy",
-   "team": "MIN",
-   "opp": "ANA",
-   "prob": 0.4077,
-   "rank": 3,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Jack Hughes",
-   "team": "NJD",
-   "opp": "SJS",
-   "prob": 0.3952,
-   "rank": 4,
    "goals": 0,
    "mood": null
   },
   {
    "name": "Tage Thompson",
    "team": "BUF",
-   "opp": "EDM",
-   "prob": 0.3892,
-   "rank": 5,
+   "opp": "CGY",
+   "prob": 0.4175,
+   "rank": 3,
    "goals": 0,
-   "mood": "cold"
+   "mood": null
+  },
+  {
+   "name": "Macklin Celebrini",
+   "team": "SJS",
+   "opp": "NYR",
+   "prob": 0.4093,
+   "rank": 4,
+   "goals": 1,
+   "mood": null
+  },
+  {
+   "name": "Matt Boldy",
+   "team": "MIN",
+   "opp": "LAK",
+   "prob": 0.3993,
+   "rank": 5,
+   "goals": 1,
+   "mood": null
   },
   {
    "name": "Jason Robertson",
    "team": "DAL",
    "opp": "SEA",
-   "prob": 0.3846,
+   "prob": 0.3793,
    "rank": 6,
-   "goals": 0,
+   "goals": 1,
    "mood": null
   },
   {
-   "name": "Alex Tuch",
-   "team": "WSH",
-   "opp": "VAN",
-   "prob": 0.3826,
+   "name": "Sebastian Aho",
+   "team": "CAR",
+   "opp": "CBJ",
+   "prob": 0.371,
    "rank": 7,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Cutter Gauthier",
-   "team": "ANA",
-   "opp": "MIN",
-   "prob": 0.3785,
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "CHI",
+   "prob": 0.3702,
    "rank": 8,
-   "goals": 0,
-   "mood": null
-  },
-  {
-   "name": "Alex DeBrincat",
-   "team": "DET",
-   "opp": "CGY",
-   "prob": 0.3723,
-   "rank": 9,
    "goals": 0,
    "mood": null
   },
@@ -127,24 +130,33 @@
    "name": "Wyatt Johnston",
    "team": "DAL",
    "opp": "SEA",
-   "prob": 0.3698,
+   "prob": 0.3682,
+   "rank": 9,
+   "goals": 0,
+   "mood": null
+  },
+  {
+   "name": "Connor McDavid",
+   "team": "EDM",
+   "opp": "WSH",
+   "prob": 0.3631,
    "rank": 10,
-   "goals": 3,
+   "goals": 1,
    "mood": null
   }
  ],
- "top10_hits": 4,
+ "top10_hits": 5,
  "tickets": {
   "Solo": {
    "players": [
     {
      "name": "Leon Draisaitl",
      "team": "EDM",
-     "prob": 0.4316,
+     "prob": 0.4426,
      "scored": true
     }
    ],
-   "prob": 0.4316,
+   "prob": 0.4426,
    "passed": true
   },
   "Duo": {
@@ -152,82 +164,82 @@
     {
      "name": "Leon Draisaitl",
      "team": "EDM",
-     "prob": 0.4316,
+     "prob": 0.4426,
      "scored": true
     },
     {
      "name": "Kirill Kaprizov",
      "team": "MIN",
-     "prob": 0.4142,
-     "scored": true
+     "prob": 0.4177,
+     "scored": false
     }
    ],
-   "prob": 0.1788,
-   "passed": true
+   "prob": 0.1849,
+   "passed": false
   },
   "Trio": {
    "players": [
     {
      "name": "Leon Draisaitl",
      "team": "EDM",
-     "prob": 0.4316,
+     "prob": 0.4426,
      "scored": true
     },
     {
      "name": "Kirill Kaprizov",
      "team": "MIN",
-     "prob": 0.4142,
-     "scored": true
+     "prob": 0.4177,
+     "scored": false
     },
     {
-     "name": "Jack Hughes",
-     "team": "NJD",
-     "prob": 0.3952,
+     "name": "Tage Thompson",
+     "team": "BUF",
+     "prob": 0.4175,
      "scored": false
     }
    ],
-   "prob": 0.0706,
+   "prob": 0.0772,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Zach Bogosian",
+   "name": "Matt Kiersted",
    "team": "MIN",
-   "opp": "ANA",
-   "prob": 0.0376,
-   "rank": 323,
-   "goals": 1,
-   "mood": "cold"
-  },
-  {
-   "name": "Jake Middleton",
-   "team": "CGY",
-   "opp": "DET",
-   "prob": 0.0466,
-   "rank": 291,
+   "opp": "LAK",
+   "prob": 0.0433,
+   "rank": 409,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Zach Whitecloud",
-   "team": "CGY",
-   "opp": "DET",
-   "prob": 0.0506,
-   "rank": 283,
+   "name": "Jeremy Lauzon",
+   "team": "VGK",
+   "opp": "UTA",
+   "prob": 0.0469,
+   "rank": 389,
+   "goals": 1,
+   "mood": null
+  },
+  {
+   "name": "Marcus Pettersson",
+   "team": "NYR",
+   "opp": "SJS",
+   "prob": 0.0509,
+   "rank": 375,
    "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 30,
-  "scored": 4,
-  "expected": 5.8
+  "n": 45,
+  "scored": 9,
+  "expected": 8.3
  },
  "cold": {
   "n": 33,
-  "scored": 4,
-  "expected": 5.4
+  "scored": 5,
+  "expected": 5.1
  },
  "history": [
   {
@@ -268,6 +280,11 @@
   {
    "date": "2026-12-01",
    "top10_hits": 4,
+   "solo": true
+  },
+  {
+   "date": "2026-12-03",
+   "top10_hits": 5,
    "solo": true
   }
  ]
