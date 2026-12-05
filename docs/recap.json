@@ -1,245 +1,213 @@
 {
- "date": "2026-12-03",
- "stage": "preview",
+ "date": "2026-12-04",
+ "stage": "final",
  "games": [
   {
-   "away": "FLA",
-   "home": "TOR"
-  },
-  {
-   "away": "NJD",
-   "home": "OTT"
-  },
-  {
-   "away": "COL",
-   "home": "DET"
-  },
-  {
    "away": "SJS",
-   "home": "NYR"
-  },
-  {
-   "away": "CBJ",
-   "home": "CAR"
-  },
-  {
-   "away": "NYI",
-   "home": "PHI"
+   "home": "NYI"
   },
   {
    "away": "CHI",
-   "home": "NSH"
+   "home": "STL"
   },
   {
    "away": "BUF",
-   "home": "CGY"
+   "home": "VAN"
   },
   {
-   "away": "WSH",
-   "home": "EDM"
-  },
-  {
-   "away": "DAL",
-   "home": "SEA"
-  },
-  {
-   "away": "UTA",
-   "home": "VGK"
-  },
-  {
-   "away": "MIN",
-   "home": "LAK"
+   "away": "SEA",
+   "home": "ANA"
   }
  ],
- "expected": 65.8,
- "actual": 63,
+ "expected": 21.6,
+ "actual": 25,
  "top10": [
   {
-   "name": "Leon Draisaitl",
-   "team": "EDM",
-   "opp": "WSH",
-   "prob": 0.4426,
+   "name": "Tage Thompson",
+   "team": "BUF",
+   "opp": "VAN",
+   "prob": 0.4363,
    "rank": 1,
-   "goals": 1,
-   "mood": "hot"
-  },
-  {
-   "name": "Kirill Kaprizov",
-   "team": "MIN",
-   "opp": "LAK",
-   "prob": 0.4177,
-   "rank": 2,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Tage Thompson",
-   "team": "BUF",
-   "opp": "CGY",
-   "prob": 0.4175,
-   "rank": 3,
-   "goals": 0,
+   "name": "Cutter Gauthier",
+   "team": "ANA",
+   "opp": "SEA",
+   "prob": 0.435,
+   "rank": 2,
+   "goals": 1,
    "mood": null
   },
   {
    "name": "Macklin Celebrini",
    "team": "SJS",
-   "opp": "NYR",
-   "prob": 0.4093,
+   "opp": "NYI",
+   "prob": 0.4338,
+   "rank": 3,
+   "goals": 1,
+   "mood": null
+  },
+  {
+   "name": "Jack Quinn",
+   "team": "BUF",
+   "opp": "VAN",
+   "prob": 0.3543,
    "rank": 4,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Matt Boldy",
-   "team": "MIN",
-   "opp": "LAK",
-   "prob": 0.3993,
+   "name": "Bo Horvat",
+   "team": "NYI",
+   "opp": "SJS",
+   "prob": 0.3444,
    "rank": 5,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Jason Robertson",
-   "team": "DAL",
+   "name": "Beckett Sennecke",
+   "team": "ANA",
    "opp": "SEA",
-   "prob": 0.3793,
+   "prob": 0.3385,
    "rank": 6,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Sebastian Aho",
-   "team": "CAR",
-   "opp": "CBJ",
-   "prob": 0.371,
-   "rank": 7,
-   "goals": 0,
-   "mood": null
-  },
-  {
-   "name": "Filip Forsberg",
-   "team": "NSH",
+   "name": "Jimmy Snuggerud",
+   "team": "STL",
    "opp": "CHI",
-   "prob": 0.3702,
-   "rank": 8,
-   "goals": 0,
+   "prob": 0.314,
+   "rank": 7,
+   "goals": 2,
    "mood": null
   },
   {
-   "name": "Wyatt Johnston",
-   "team": "DAL",
-   "opp": "SEA",
-   "prob": 0.3682,
+   "name": "Zach Benson",
+   "team": "BUF",
+   "opp": "VAN",
+   "prob": 0.3104,
+   "rank": 8,
+   "goals": 2,
+   "mood": null
+  },
+  {
+   "name": "Dylan Holloway",
+   "team": "STL",
+   "opp": "CHI",
+   "prob": 0.3101,
    "rank": 9,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Connor McDavid",
-   "team": "EDM",
-   "opp": "WSH",
-   "prob": 0.3631,
+   "name": "Mikael Granlund",
+   "team": "ANA",
+   "opp": "SEA",
+   "prob": 0.2889,
    "rank": 10,
    "goals": 1,
    "mood": null
   }
  ],
- "top10_hits": 5,
+ "top10_hits": 6,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Leon Draisaitl",
-     "team": "EDM",
-     "prob": 0.4426,
-     "scored": true
+     "name": "Tage Thompson",
+     "team": "BUF",
+     "prob": 0.4363,
+     "scored": false
     }
    ],
-   "prob": 0.4426,
-   "passed": true
+   "prob": 0.4363,
+   "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Leon Draisaitl",
-     "team": "EDM",
-     "prob": 0.4426,
-     "scored": true
+     "name": "Tage Thompson",
+     "team": "BUF",
+     "prob": 0.4363,
+     "scored": false
     },
     {
-     "name": "Kirill Kaprizov",
-     "team": "MIN",
-     "prob": 0.4177,
-     "scored": false
+     "name": "Cutter Gauthier",
+     "team": "ANA",
+     "prob": 0.435,
+     "scored": true
     }
    ],
-   "prob": 0.1849,
+   "prob": 0.1898,
    "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Leon Draisaitl",
-     "team": "EDM",
-     "prob": 0.4426,
+     "name": "Tage Thompson",
+     "team": "BUF",
+     "prob": 0.4363,
+     "scored": false
+    },
+    {
+     "name": "Cutter Gauthier",
+     "team": "ANA",
+     "prob": 0.435,
      "scored": true
     },
     {
-     "name": "Kirill Kaprizov",
-     "team": "MIN",
-     "prob": 0.4177,
-     "scored": false
-    },
-    {
-     "name": "Tage Thompson",
-     "team": "BUF",
-     "prob": 0.4175,
-     "scored": false
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4338,
+     "scored": true
     }
    ],
-   "prob": 0.0772,
+   "prob": 0.0823,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Matt Kiersted",
-   "team": "MIN",
-   "opp": "LAK",
-   "prob": 0.0433,
-   "rank": 409,
+   "name": "Ryan Lindgren",
+   "team": "SEA",
+   "opp": "ANA",
+   "prob": 0.0395,
+   "rank": 139,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Jeremy Lauzon",
-   "team": "VGK",
-   "opp": "UTA",
-   "prob": 0.0469,
-   "rank": 389,
+   "name": "Drew Helleson",
+   "team": "ANA",
+   "opp": "SEA",
+   "prob": 0.0446,
+   "rank": 135,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Marcus Pettersson",
-   "team": "NYR",
-   "opp": "SJS",
-   "prob": 0.0509,
-   "rank": 375,
+   "name": "Owen Power",
+   "team": "BUF",
+   "opp": "VAN",
+   "prob": 0.1131,
+   "rank": 87,
    "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 45,
-  "scored": 9,
-  "expected": 8.3
+  "n": 15,
+  "scored": 2,
+  "expected": 2.3
  },
  "cold": {
-  "n": 33,
-  "scored": 5,
-  "expected": 5.1
+  "n": 12,
+  "scored": 2,
+  "expected": 1.8
  },
  "history": [
   {
@@ -286,6 +254,11 @@
    "date": "2026-12-03",
    "top10_hits": 5,
    "solo": true
+  },
+  {
+   "date": "2026-12-04",
+   "top10_hits": 6,
+   "solo": false
   }
  ]
 }
