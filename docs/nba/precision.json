@@ -59,37 +59,37 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-12-03",
+  "date": "2026-12-04",
   "top": [
    {
-    "name": "Giannis Antetokounmpo",
-    "prob": 0.8741,
+    "name": "Victor Wembanyama",
+    "prob": 0.9195,
     "scored": true,
-    "pts": 29
+    "pts": 40
    },
    {
-    "name": "Donovan Mitchell",
-    "prob": 0.8297,
-    "scored": true,
-    "pts": 22
-   },
-   {
-    "name": "Deni Avdija",
-    "prob": 0.6795,
-    "scored": true,
-    "pts": 27
-   },
-   {
-    "name": "Anthony Davis",
-    "prob": 0.5947,
+    "name": "Tyrese Maxey",
+    "prob": 0.7027,
     "scored": false,
-    "pts": 19
+    "pts": 15
    },
    {
-    "name": "Keyonte George",
-    "prob": 0.5555,
-    "scored": false,
-    "pts": 19
+    "name": "Jalen Johnson",
+    "prob": 0.6827,
+    "scored": true,
+    "pts": 23
+   },
+   {
+    "name": "Cooper Flagg",
+    "prob": 0.5621,
+    "scored": true,
+    "pts": 38
+   },
+   {
+    "name": "Joel Embiid",
+    "prob": 0.5455,
+    "scored": true,
+    "pts": 24
    }
   ]
  }

@@ -1,230 +1,226 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "stage": "update",
  "games": [
   {
-   "away": "WAS",
-   "home": "MIA"
+   "away": "PHI",
+   "home": "ATL"
   },
   {
-   "away": "CLE",
-   "home": "CHI"
-  },
-  {
-   "away": "UTA",
-   "home": "POR"
+   "away": "SAS",
+   "home": "DAL"
   }
  ],
- "expected": 9.2,
- "actual": 10,
+ "expected": 6.5,
+ "actual": 8,
  "top10": [
   {
-   "name": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "opp": "WAS",
-   "prob": 0.8741,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "DAL",
+   "prob": 0.9195,
    "rank": 1,
-   "pts": 29,
+   "pts": 40,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Donovan Mitchell",
-   "team": "CLE",
-   "opp": "CHI",
-   "prob": 0.8297,
+   "name": "Tyrese Maxey",
+   "team": "PHI",
+   "opp": "ATL",
+   "prob": 0.7027,
    "rank": 2,
-   "pts": 22,
-   "hit": true,
+   "pts": 15,
+   "hit": false,
    "mood": null
   },
   {
-   "name": "Deni Avdija",
-   "team": "POR",
-   "opp": "UTA",
-   "prob": 0.6795,
+   "name": "Jalen Johnson",
+   "team": "ATL",
+   "opp": "PHI",
+   "prob": 0.6827,
    "rank": 3,
-   "pts": 27,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Anthony Davis",
-   "team": "WAS",
-   "opp": "MIA",
-   "prob": 0.5947,
-   "rank": 4,
-   "pts": 19,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Keyonte George",
-   "team": "UTA",
-   "opp": "POR",
-   "prob": 0.5555,
-   "rank": 5,
-   "pts": 19,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "James Harden",
-   "team": "CLE",
-   "opp": "CHI",
-   "prob": 0.5005,
-   "rank": 6,
-   "pts": 19,
-   "hit": false,
-   "mood": "hot"
-  },
-  {
-   "name": "Bam Adebayo",
-   "team": "MIA",
-   "opp": "WAS",
-   "prob": 0.4957,
-   "rank": 7,
    "pts": 23,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Ja Morant",
-   "team": "POR",
-   "opp": "UTA",
-   "prob": 0.4336,
-   "rank": 8,
-   "pts": 14,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Darryn Peterson",
-   "team": "UTA",
-   "opp": "POR",
-   "prob": 0.3449,
-   "rank": 9,
-   "pts": 22,
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "SAS",
+   "prob": 0.5621,
+   "rank": 4,
+   "pts": 38,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Matas Buzelis",
-   "team": "CHI",
-   "opp": "CLE",
-   "prob": 0.3323,
-   "rank": 10,
+   "name": "Joel Embiid",
+   "team": "PHI",
+   "opp": "ATL",
+   "prob": 0.5455,
+   "rank": 5,
+   "pts": 24,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "PHI",
+   "prob": 0.4773,
+   "rank": 6,
+   "pts": 21,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Kyrie Irving",
+   "team": "DAL",
+   "opp": "SAS",
+   "prob": 0.4622,
+   "rank": 7,
    "pts": 16,
    "hit": false,
+   "mood": null
+  },
+  {
+   "name": "LeBron James",
+   "team": "PHI",
+   "opp": "ATL",
+   "prob": 0.3895,
+   "rank": 8,
+   "pts": 28,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "DAL",
+   "prob": 0.3879,
+   "rank": 9,
+   "pts": 14,
+   "hit": false,
+   "mood": "hot"
+  },
+  {
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "opp": "DAL",
+   "prob": 0.3308,
+   "rank": 10,
+   "pts": 31,
+   "hit": true,
    "mood": "hot"
   }
  ],
- "top10_hits": 5,
+ "top10_hits": 7,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8741,
-     "pts": 29,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9195,
+     "pts": 40,
      "scored": true
     }
    ],
-   "prob": 0.8741,
+   "prob": 0.9195,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8741,
-     "pts": 29,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9195,
+     "pts": 40,
      "scored": true
     },
     {
-     "name": "Donovan Mitchell",
-     "team": "CLE",
-     "prob": 0.8297,
-     "pts": 22,
-     "scored": true
+     "name": "Tyrese Maxey",
+     "team": "PHI",
+     "prob": 0.7027,
+     "pts": 15,
+     "scored": false
     }
    ],
-   "prob": 0.7252,
-   "passed": true
+   "prob": 0.6461,
+   "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8741,
-     "pts": 29,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9195,
+     "pts": 40,
      "scored": true
     },
     {
-     "name": "Donovan Mitchell",
-     "team": "CLE",
-     "prob": 0.8297,
-     "pts": 22,
-     "scored": true
+     "name": "Tyrese Maxey",
+     "team": "PHI",
+     "prob": 0.7027,
+     "pts": 15,
+     "scored": false
     },
     {
-     "name": "Deni Avdija",
-     "team": "POR",
-     "prob": 0.6795,
-     "pts": 27,
+     "name": "Jalen Johnson",
+     "team": "ATL",
+     "prob": 0.6827,
+     "pts": 23,
      "scored": true
     }
    ],
-   "prob": 0.4928,
-   "passed": true
+   "prob": 0.4411,
+   "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Tre Johnson",
-   "team": "WAS",
-   "opp": "MIA",
-   "prob": 0.0212,
-   "rank": 41,
-   "pts": 22,
-   "hit": true,
-   "mood": "cold"
-  },
-  {
-   "name": "Jarrett Allen",
-   "team": "CLE",
-   "opp": "CHI",
-   "prob": 0.1146,
-   "rank": 23,
-   "pts": 22,
+   "name": "Daniel Gafford",
+   "team": "DAL",
+   "opp": "SAS",
+   "prob": 0.0091,
+   "rank": 27,
+   "pts": 32,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Scoot Henderson",
-   "team": "POR",
-   "opp": "UTA",
-   "prob": 0.1796,
-   "rank": 17,
-   "pts": 26,
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "opp": "DAL",
+   "prob": 0.3308,
+   "rank": 10,
+   "pts": 31,
+   "hit": true,
+   "mood": "hot"
+  },
+  {
+   "name": "LeBron James",
+   "team": "PHI",
+   "opp": "ATL",
+   "prob": 0.3895,
+   "rank": 8,
+   "pts": 28,
    "hit": true,
    "mood": null
   }
  ],
  "hot": {
-  "n": 5,
-  "scored": 0,
-  "expected": 1.0
+  "n": 6,
+  "scored": 1,
+  "expected": 0.8
  },
  "cold": {
-  "n": 8,
-  "scored": 1,
-  "expected": 0.2
+  "n": 1,
+  "scored": 0,
+  "expected": 0.0
  },
  "history": [
   {
@@ -255,6 +251,11 @@
   {
    "date": "2026-12-03",
    "top10_hits": 5,
+   "solo": true
+  },
+  {
+   "date": "2026-12-04",
+   "top10_hits": 7,
    "solo": true
   }
  ]
