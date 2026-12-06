@@ -59,37 +59,37 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-12-04",
+  "date": "2026-12-05",
   "top": [
    {
-    "name": "Victor Wembanyama",
-    "prob": 0.9195,
+    "name": "Jayson Tatum",
+    "prob": 0.7448,
     "scored": true,
-    "pts": 40
+    "pts": 27
    },
    {
-    "name": "Tyrese Maxey",
-    "prob": 0.7027,
-    "scored": false,
-    "pts": 15
-   },
-   {
-    "name": "Jalen Johnson",
-    "prob": 0.6827,
+    "name": "Deni Avdija",
+    "prob": 0.6479,
     "scored": true,
     "pts": 23
    },
    {
-    "name": "Cooper Flagg",
-    "prob": 0.5621,
-    "scored": true,
-    "pts": 38
+    "name": "Ty Jerome",
+    "prob": 0.473,
+    "scored": false,
+    "pts": 15
    },
    {
-    "name": "Joel Embiid",
-    "prob": 0.5455,
+    "name": "Ja Morant",
+    "prob": 0.3961,
     "scored": true,
-    "pts": 24
+    "pts": 26
+   },
+   {
+    "name": "Cedric Coward",
+    "prob": 0.2857,
+    "scored": false,
+    "pts": 9
    }
   ]
  }
