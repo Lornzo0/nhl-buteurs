@@ -1,213 +1,245 @@
 {
- "date": "2026-12-04",
- "stage": "final",
+ "date": "2026-12-05",
+ "stage": "update",
  "games": [
   {
-   "away": "SJS",
-   "home": "NYI"
+   "away": "DET",
+   "home": "BOS"
   },
   {
-   "away": "CHI",
-   "home": "STL"
+   "away": "FLA",
+   "home": "MTL"
   },
   {
-   "away": "BUF",
+   "away": "CBJ",
+   "home": "NSH"
+  },
+  {
+   "away": "NJD",
+   "home": "PIT"
+  },
+  {
+   "away": "WSH",
+   "home": "CGY"
+  },
+  {
+   "away": "TBL",
+   "home": "OTT"
+  },
+  {
+   "away": "COL",
+   "home": "NYR"
+  },
+  {
+   "away": "TOR",
+   "home": "CAR"
+  },
+  {
+   "away": "WPG",
+   "home": "VGK"
+  },
+  {
+   "away": "PHI",
+   "home": "MIN"
+  },
+  {
+   "away": "UTA",
+   "home": "LAK"
+  },
+  {
+   "away": "DAL",
    "home": "VAN"
-  },
-  {
-   "away": "SEA",
-   "home": "ANA"
   }
  ],
- "expected": 21.6,
- "actual": 25,
+ "expected": 65.8,
+ "actual": 67,
  "top10": [
   {
-   "name": "Tage Thompson",
-   "team": "BUF",
-   "opp": "VAN",
-   "prob": 0.4363,
+   "name": "Kirill Kaprizov",
+   "team": "MIN",
+   "opp": "PHI",
+   "prob": 0.4172,
    "rank": 1,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Cutter Gauthier",
-   "team": "ANA",
-   "opp": "SEA",
-   "prob": 0.435,
+   "name": "Kyle Connor",
+   "team": "WPG",
+   "opp": "VGK",
+   "prob": 0.4157,
    "rank": 2,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Macklin Celebrini",
-   "team": "SJS",
-   "opp": "NYI",
-   "prob": 0.4338,
-   "rank": 3,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Jack Quinn",
-   "team": "BUF",
+   "name": "Jason Robertson",
+   "team": "DAL",
    "opp": "VAN",
-   "prob": 0.3543,
+   "prob": 0.4057,
+   "rank": 3,
+   "goals": 0,
+   "mood": null
+  },
+  {
+   "name": "Matt Boldy",
+   "team": "MIN",
+   "opp": "PHI",
+   "prob": 0.3976,
    "rank": 4,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Bo Horvat",
-   "team": "NYI",
-   "opp": "SJS",
-   "prob": 0.3444,
+   "name": "Jack Hughes",
+   "team": "NJD",
+   "opp": "PIT",
+   "prob": 0.3909,
    "rank": 5,
+   "goals": 2,
+   "mood": null
+  },
+  {
+   "name": "Wyatt Johnston",
+   "team": "DAL",
+   "opp": "VAN",
+   "prob": 0.3746,
+   "rank": 6,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Beckett Sennecke",
-   "team": "ANA",
-   "opp": "SEA",
-   "prob": 0.3385,
-   "rank": 6,
+   "name": "Sebastian Aho",
+   "team": "CAR",
+   "opp": "TOR",
+   "prob": 0.3718,
+   "rank": 7,
+   "goals": 0,
+   "mood": "hot"
+  },
+  {
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "CBJ",
+   "prob": 0.3667,
+   "rank": 8,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Jimmy Snuggerud",
-   "team": "STL",
-   "opp": "CHI",
-   "prob": 0.314,
-   "rank": 7,
-   "goals": 2,
-   "mood": null
-  },
-  {
-   "name": "Zach Benson",
-   "team": "BUF",
-   "opp": "VAN",
-   "prob": 0.3104,
-   "rank": 8,
-   "goals": 2,
-   "mood": null
-  },
-  {
-   "name": "Dylan Holloway",
-   "team": "STL",
-   "opp": "CHI",
-   "prob": 0.3101,
+   "name": "Dylan Guenther",
+   "team": "UTA",
+   "opp": "LAK",
+   "prob": 0.3601,
    "rank": 9,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Mikael Granlund",
-   "team": "ANA",
-   "opp": "SEA",
-   "prob": 0.2889,
+   "name": "Artemi Panarin",
+   "team": "LAK",
+   "opp": "UTA",
+   "prob": 0.353,
    "rank": 10,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   }
  ],
- "top10_hits": 6,
+ "top10_hits": 2,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Tage Thompson",
-     "team": "BUF",
-     "prob": 0.4363,
+     "name": "Kirill Kaprizov",
+     "team": "MIN",
+     "prob": 0.4172,
      "scored": false
     }
    ],
-   "prob": 0.4363,
+   "prob": 0.4172,
    "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Tage Thompson",
-     "team": "BUF",
-     "prob": 0.4363,
+     "name": "Kirill Kaprizov",
+     "team": "MIN",
+     "prob": 0.4172,
      "scored": false
     },
     {
-     "name": "Cutter Gauthier",
-     "team": "ANA",
-     "prob": 0.435,
-     "scored": true
+     "name": "Kyle Connor",
+     "team": "WPG",
+     "prob": 0.4157,
+     "scored": false
     }
    ],
-   "prob": 0.1898,
+   "prob": 0.1734,
    "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Tage Thompson",
-     "team": "BUF",
-     "prob": 0.4363,
+     "name": "Kirill Kaprizov",
+     "team": "MIN",
+     "prob": 0.4172,
      "scored": false
     },
     {
-     "name": "Cutter Gauthier",
-     "team": "ANA",
-     "prob": 0.435,
-     "scored": true
+     "name": "Kyle Connor",
+     "team": "WPG",
+     "prob": 0.4157,
+     "scored": false
     },
     {
-     "name": "Macklin Celebrini",
-     "team": "SJS",
-     "prob": 0.4338,
-     "scored": true
+     "name": "Jason Robertson",
+     "team": "DAL",
+     "prob": 0.4057,
+     "scored": false
     }
    ],
-   "prob": 0.0823,
+   "prob": 0.0704,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Ryan Lindgren",
-   "team": "SEA",
-   "opp": "ANA",
-   "prob": 0.0395,
-   "rank": 139,
+   "name": "Jake Middleton",
+   "team": "CGY",
+   "opp": "WSH",
+   "prob": 0.0459,
+   "rank": 388,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Drew Helleson",
-   "team": "ANA",
-   "opp": "SEA",
-   "prob": 0.0446,
-   "rank": 135,
+   "name": "Brent Burns",
+   "team": "COL",
+   "opp": "NYR",
+   "prob": 0.0473,
+   "rank": 383,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Owen Power",
-   "team": "BUF",
-   "opp": "VAN",
-   "prob": 0.1131,
-   "rank": 87,
+   "name": "Tyler Kleven",
+   "team": "OTT",
+   "opp": "TBL",
+   "prob": 0.0544,
+   "rank": 364,
    "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 15,
-  "scored": 2,
-  "expected": 2.3
+  "n": 31,
+  "scored": 4,
+  "expected": 5.0
  },
  "cold": {
-  "n": 12,
+  "n": 31,
   "scored": 2,
-  "expected": 1.8
+  "expected": 4.1
  },
  "history": [
   {
@@ -258,6 +290,11 @@
   {
    "date": "2026-12-04",
    "top10_hits": 6,
+   "solo": false
+  },
+  {
+   "date": "2026-12-05",
+   "top10_hits": 2,
    "solo": false
   }
  ]
