@@ -1,226 +1,246 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-05",
- "stage": "update",
+ "date": "2026-12-06",
+ "stage": "final",
  "games": [
   {
-   "away": "BOS",
-   "home": "DET"
+   "away": "PHX",
+   "home": "HOU"
   },
   {
-   "away": "MEM",
-   "home": "POR"
+   "away": "MIL",
+   "home": "UTA"
+  },
+  {
+   "away": "ORL",
+   "home": "CLE"
+  },
+  {
+   "away": "WAS",
+   "home": "NYK"
+  },
+  {
+   "away": "LAC",
+   "home": "MIN"
+  },
+  {
+   "away": "LAL",
+   "home": "OKC"
+  },
+  {
+   "away": "SAC",
+   "home": "DEN"
   }
  ],
- "expected": 4.4,
- "actual": 7,
+ "expected": 19.4,
+ "actual": 24,
  "top10": [
   {
-   "name": "Jayson Tatum",
-   "team": "BOS",
-   "opp": "DET",
-   "prob": 0.7448,
+   "name": "Luka Doncic",
+   "team": "LAL",
+   "opp": "OKC",
+   "prob": 0.9189,
    "rank": 1,
    "pts": 27,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Deni Avdija",
-   "team": "POR",
-   "opp": "MEM",
-   "prob": 0.6479,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "LAL",
+   "prob": 0.9102,
    "rank": 2,
    "pts": 23,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Ty Jerome",
-   "team": "MEM",
-   "opp": "POR",
-   "prob": 0.473,
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "opp": "WAS",
+   "prob": 0.7916,
    "rank": 3,
-   "pts": 15,
-   "hit": false,
+   "pts": 37,
+   "hit": true,
    "mood": null
   },
   {
-   "name": "Ja Morant",
-   "team": "POR",
-   "opp": "MEM",
-   "prob": 0.3961,
+   "name": "Darius Acuff Jr.",
+   "team": "SAC",
+   "opp": "DEN",
+   "prob": 0.7343,
    "rank": 4,
-   "pts": 26,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Cedric Coward",
-   "team": "MEM",
-   "opp": "POR",
-   "prob": 0.2857,
-   "rank": 5,
-   "pts": 9,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Paul George",
-   "team": "BOS",
-   "opp": "DET",
-   "prob": 0.2829,
-   "rank": 6,
-   "pts": 16,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Scoot Henderson",
-   "team": "POR",
-   "opp": "MEM",
-   "prob": 0.2076,
-   "rank": 7,
-   "pts": 15,
-   "hit": false,
-   "mood": "hot"
-  },
-  {
-   "name": "Isaiah Joe",
-   "team": "DET",
-   "opp": "BOS",
-   "prob": 0.1336,
-   "rank": 9,
-   "pts": 21,
-   "hit": true,
-   "mood": "hot"
-  },
-  {
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "opp": "BOS",
-   "prob": 0.1219,
-   "rank": 10,
    "pts": 22,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Derrick White",
-   "team": "BOS",
-   "opp": "DET",
-   "prob": 0.1154,
-   "rank": 11,
-   "pts": 12,
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "opp": "SAC",
+   "prob": 0.7249,
+   "rank": 5,
+   "pts": 30,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "ORL",
+   "prob": 0.7084,
+   "rank": 6,
+   "pts": 31,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Karl-Anthony Towns",
+   "team": "NYK",
+   "opp": "WAS",
+   "prob": 0.65,
+   "rank": 7,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "opp": "SAC",
+   "prob": 0.6022,
+   "rank": 8,
+   "pts": 15,
    "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Devin Booker",
+   "team": "PHX",
+   "opp": "HOU",
+   "prob": 0.5984,
+   "rank": 9,
+   "pts": 31,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Franz Wagner",
+   "team": "ORL",
+   "opp": "CLE",
+   "prob": 0.5971,
+   "rank": 10,
+   "pts": 37,
+   "hit": true,
    "mood": null
   }
  ],
- "top10_hits": 5,
+ "top10_hits": 9,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Jayson Tatum",
-     "team": "BOS",
-     "prob": 0.7448,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9189,
      "pts": 27,
      "scored": true
     }
    ],
-   "prob": 0.7448,
+   "prob": 0.9189,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Jayson Tatum",
-     "team": "BOS",
-     "prob": 0.7448,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9189,
      "pts": 27,
      "scored": true
     },
     {
-     "name": "Deni Avdija",
-     "team": "POR",
-     "prob": 0.6479,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9102,
      "pts": 23,
      "scored": true
     }
    ],
-   "prob": 0.4826,
+   "prob": 0.8364,
    "passed": true
   },
   "Trio": {
    "players": [
     {
-     "name": "Jayson Tatum",
-     "team": "BOS",
-     "prob": 0.7448,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9189,
      "pts": 27,
      "scored": true
     },
     {
-     "name": "Deni Avdija",
-     "team": "POR",
-     "prob": 0.6479,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9102,
      "pts": 23,
      "scored": true
     },
     {
-     "name": "Ty Jerome",
-     "team": "MEM",
-     "prob": 0.473,
-     "pts": 15,
-     "scored": false
+     "name": "Jalen Brunson",
+     "team": "NYK",
+     "prob": 0.7916,
+     "pts": 37,
+     "scored": true
     }
    ],
-   "prob": 0.2282,
-   "passed": false
+   "prob": 0.6621,
+   "passed": true
   }
  },
  "surprises": [
   {
-   "name": "Cam Spencer",
-   "team": "MEM",
-   "opp": "POR",
-   "prob": 0.0945,
-   "rank": 14,
-   "pts": 24,
+   "name": "De'Andre Hunter",
+   "team": "SAC",
+   "opp": "DEN",
+   "prob": 0.1065,
+   "rank": 46,
+   "pts": 26,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Payton Pritchard",
-   "team": "BOS",
-   "opp": "DET",
-   "prob": 0.105,
-   "rank": 12,
-   "pts": 23,
+   "name": "Jabari Smith Jr.",
+   "team": "HOU",
+   "opp": "PHX",
+   "prob": 0.1211,
+   "rank": 42,
+   "pts": 20,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Daniss Jenkins",
-   "team": "DET",
-   "opp": "BOS",
-   "prob": 0.1219,
-   "rank": 10,
-   "pts": 22,
+   "name": "Jared McCain",
+   "team": "OKC",
+   "opp": "LAL",
+   "prob": 0.1263,
+   "rank": 41,
+   "pts": 21,
    "hit": true,
    "mood": null
   }
  ],
  "hot": {
-  "n": 7,
-  "scored": 1,
-  "expected": 0.4
+  "n": 8,
+  "scored": 0,
+  "expected": 0.9
  },
  "cold": {
-  "n": 4,
+  "n": 14,
   "scored": 0,
-  "expected": 0.0
+  "expected": 0.3
  },
  "history": [
   {
@@ -261,6 +281,11 @@
   {
    "date": "2026-12-05",
    "top10_hits": 5,
+   "solo": true
+  },
+  {
+   "date": "2026-12-06",
+   "top10_hits": 9,
    "solo": true
   }
  ]
