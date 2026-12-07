@@ -53,62 +53,62 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-12-05",
+  "date": "2026-12-06",
   "top": [
    {
-    "name": "Kirill Kaprizov",
-    "prob": 0.4172,
+    "name": "Leon Draisaitl",
+    "prob": 0.4655,
+    "scored": true
+   },
+   {
+    "name": "Macklin Celebrini",
+    "prob": 0.4326,
+    "scored": false
+   },
+   {
+    "name": "Tage Thompson",
+    "prob": 0.4121,
+    "scored": false
+   },
+   {
+    "name": "Cutter Gauthier",
+    "prob": 0.4111,
     "scored": false
    },
    {
     "name": "Kyle Connor",
-    "prob": 0.4157,
+    "prob": 0.4087,
     "scored": false
-   },
-   {
-    "name": "Jason Robertson",
-    "prob": 0.4057,
-    "scored": false
-   },
-   {
-    "name": "Matt Boldy",
-    "prob": 0.3976,
-    "scored": false
-   },
-   {
-    "name": "Jack Hughes",
-    "prob": 0.3909,
-    "scored": true
    }
   ]
  },
- "nights": 11,
- "n": 3402,
- "top10_hits": 3.64,
+ "nights": 12,
+ "n": 3618,
+ "top10_hits": 3.58,
  "calibration": [
   {
    "bin": "5–15 %",
    "pred": 0.097,
-   "obs": 0.087,
-   "n": 1462
+   "obs": 0.089,
+   "n": 1560
   },
   {
    "bin": "15–25 %",
    "pred": 0.195,
-   "obs": 0.193,
-   "n": 950
+   "obs": 0.191,
+   "n": 1007
   },
   {
    "bin": "25–35 %",
    "pred": 0.286,
-   "obs": 0.259,
-   "n": 471
+   "obs": 0.261,
+   "n": 501
   },
   {
    "bin": "35–45 %",
-   "pred": 0.386,
-   "obs": 0.367,
-   "n": 109
+   "pred": 0.387,
+   "obs": 0.348,
+   "n": 115
   }
  ]
 }
