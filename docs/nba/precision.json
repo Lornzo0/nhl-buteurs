@@ -1,5 +1,5 @@
 {
- "source": "backtest",
+ "source": "live",
  "backtest": {
   "n": 28437,
   "nights": 212,
@@ -59,38 +59,79 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top": [
    {
-    "name": "Luka Doncic",
-    "prob": 0.9189,
+    "name": "Scottie Barnes",
+    "prob": 0.8443,
     "scored": true,
-    "pts": 27
+    "pts": 54
    },
    {
-    "name": "Shai Gilgeous-Alexander",
-    "prob": 0.9102,
+    "name": "Julius Randle",
+    "prob": 0.6249,
     "scored": true,
-    "pts": 23
+    "pts": 24
    },
    {
-    "name": "Jalen Brunson",
-    "prob": 0.7916,
+    "name": "Michael Porter Jr.",
+    "prob": 0.6182,
     "scored": true,
-    "pts": 37
+    "pts": 21
    },
    {
-    "name": "Darius Acuff Jr.",
-    "prob": 0.7343,
+    "name": "Zion Williamson",
+    "prob": 0.5929,
     "scored": true,
-    "pts": 22
+    "pts": 29
    },
    {
-    "name": "Nikola Jokic",
-    "prob": 0.7249,
+    "name": "Bam Adebayo",
+    "prob": 0.5744,
     "scored": true,
-    "pts": 30
+    "pts": 20
    }
   ]
- }
+ },
+ "nights": 10,
+ "n": 1178,
+ "top10_hits": 6.9,
+ "calibration": [
+  {
+   "bin": "5–20 %",
+   "pred": 0.103,
+   "obs": 0.13,
+   "n": 301
+  },
+  {
+   "bin": "20–35 %",
+   "pred": 0.275,
+   "obs": 0.453,
+   "n": 86
+  },
+  {
+   "bin": "35–50 %",
+   "pred": 0.427,
+   "obs": 0.426,
+   "n": 54
+  },
+  {
+   "bin": "50–65 %",
+   "pred": 0.571,
+   "obs": 0.596,
+   "n": 52
+  },
+  {
+   "bin": "65–80 %",
+   "pred": 0.718,
+   "obs": 0.815,
+   "n": 27
+  },
+  {
+   "bin": "80 %+",
+   "pred": 0.873,
+   "obs": 0.87,
+   "n": 23
+  }
+ ]
 }
