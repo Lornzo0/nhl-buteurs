@@ -1,114 +1,119 @@
 {
  "source": "live",
  "backtest": {
-  "n": 49142,
-  "nights": 178,
-  "logloss": 0.3954,
-  "logloss_naive": 0.4018,
-  "top10_naive": 3.58,
-  "gain_vs_naive": 4.7,
-  "auc": 0.703,
+  "n": 49392,
+  "nights": 181,
+  "logloss": 0.3957,
+  "logloss_naive": 0.4019,
+  "top10_naive": 3.51,
+  "gain_vs_naive": 6.3,
+  "auc": 0.702,
   "brier": 0.1213,
-  "top10_hits": 3.75,
+  "top10_hits": 3.73,
   "calibration": [
    {
     "bin": "5–15 %",
     "pred": 0.096,
-    "obs": 0.096,
-    "n": 22598
+    "obs": 0.097,
+    "n": 22813
    },
    {
     "bin": "15–25 %",
     "pred": 0.193,
     "obs": 0.2,
-    "n": 12612
+    "n": 12656
    },
    {
     "bin": "25–35 %",
     "pred": 0.294,
-    "obs": 0.282,
-    "n": 6263
+    "obs": 0.281,
+    "n": 6484
    },
    {
     "bin": "35–45 %",
-    "pred": 0.387,
-    "obs": 0.389,
-    "n": 2183
+    "pred": 0.386,
+    "obs": 0.388,
+    "n": 2067
    },
    {
     "bin": "45 %+",
-    "pred": 0.461,
-    "obs": 0.471,
-    "n": 68
+    "pred": 0.464,
+    "obs": 0.484,
+    "n": 64
    }
   ],
   "period": [
-   "2025-11-26",
-   "2026-11-29"
+   "2025-12-01",
+   "2026-12-06"
   ],
   "variant": {
    "num_leaves": 15,
    "min_child_samples": 500
   },
-  "duel": null
+  "duel": {
+   "n": 3394,
+   "challenger": 0.3968,
+   "champion": 0.3973,
+   "winner": "challenger"
+  }
  },
  "last_night": {
-  "date": "2026-12-06",
+  "date": "2026-12-07",
   "top": [
    {
-    "name": "Leon Draisaitl",
-    "prob": 0.4655,
+    "name": "Jack Hughes",
+    "prob": 0.4027,
+    "scored": false
+   },
+   {
+    "name": "Jake Guentzel",
+    "prob": 0.3568,
+    "scored": false
+   },
+   {
+    "name": "Alex Tuch",
+    "prob": 0.3548,
+    "scored": false
+   },
+   {
+    "name": "Martin Necas",
+    "prob": 0.3372,
+    "scored": false
+   },
+   {
+    "name": "Nazem Kadri",
+    "prob": 0.3203,
     "scored": true
-   },
-   {
-    "name": "Macklin Celebrini",
-    "prob": 0.4326,
-    "scored": false
-   },
-   {
-    "name": "Tage Thompson",
-    "prob": 0.4121,
-    "scored": false
-   },
-   {
-    "name": "Cutter Gauthier",
-    "prob": 0.4111,
-    "scored": false
-   },
-   {
-    "name": "Kyle Connor",
-    "prob": 0.4087,
-    "scored": false
    }
   ]
  },
- "nights": 12,
- "n": 3618,
- "top10_hits": 3.58,
+ "nights": 13,
+ "n": 3761,
+ "top10_hits": 3.46,
  "calibration": [
   {
    "bin": "5–15 %",
    "pred": 0.097,
-   "obs": 0.089,
-   "n": 1560
+   "obs": 0.088,
+   "n": 1617
   },
   {
    "bin": "15–25 %",
    "pred": 0.195,
-   "obs": 0.191,
-   "n": 1007
+   "obs": 0.19,
+   "n": 1053
   },
   {
    "bin": "25–35 %",
    "pred": 0.286,
-   "obs": 0.261,
-   "n": 501
+   "obs": 0.266,
+   "n": 518
   },
   {
    "bin": "35–45 %",
    "pred": 0.387,
-   "obs": 0.348,
-   "n": 115
+   "obs": 0.339,
+   "n": 118
   }
  ]
 }
