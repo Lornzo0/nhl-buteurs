@@ -1,213 +1,237 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "stage": "update",
  "games": [
   {
+   "away": "VGK",
+   "home": "MTL"
+  },
+  {
+   "away": "ANA",
+   "home": "OTT"
+  },
+  {
+   "away": "BOS",
+   "home": "FLA"
+  },
+  {
+   "away": "NYR",
+   "home": "CAR"
+  },
+  {
+   "away": "PHI",
+   "home": "WPG"
+  },
+  {
+   "away": "CHI",
+   "home": "PIT"
+  },
+  {
    "away": "COL",
-   "home": "NYI"
+   "home": "STL"
   },
   {
-   "away": "CBJ",
-   "home": "TBL"
+   "away": "NSH",
+   "home": "CGY"
   },
   {
-   "away": "NJD",
-   "home": "NYR"
+   "away": "EDM",
+   "home": "MIN"
   },
   {
-   "away": "WSH",
-   "home": "VAN"
+   "away": "SEA",
+   "home": "SJS"
   }
  ],
- "expected": 21.3,
- "actual": 19,
+ "expected": 55.0,
+ "actual": 69,
  "top10": [
   {
-   "name": "Jack Hughes",
-   "team": "NJD",
-   "opp": "NYR",
-   "prob": 0.4027,
+   "name": "Macklin Celebrini",
+   "team": "SJS",
+   "opp": "SEA",
+   "prob": 0.4334,
    "rank": 1,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Jake Guentzel",
-   "team": "TBL",
-   "opp": "CBJ",
-   "prob": 0.3568,
+   "name": "Leon Draisaitl",
+   "team": "EDM",
+   "opp": "MIN",
+   "prob": 0.423,
    "rank": 2,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Alex Tuch",
-   "team": "WSH",
-   "opp": "VAN",
-   "prob": 0.3548,
+   "name": "Kyle Connor",
+   "team": "WPG",
+   "opp": "PHI",
+   "prob": 0.4079,
    "rank": 3,
-   "goals": 0,
+   "goals": 1,
    "mood": null
   },
   {
-   "name": "Martin Necas",
-   "team": "COL",
-   "opp": "NYI",
-   "prob": 0.3372,
+   "name": "Kirill Kaprizov",
+   "team": "MIN",
+   "opp": "EDM",
+   "prob": 0.3908,
    "rank": 4,
    "goals": 0,
-   "mood": null
+   "mood": "cold"
   },
   {
-   "name": "Nazem Kadri",
-   "team": "COL",
-   "opp": "NYI",
-   "prob": 0.3203,
+   "name": "Matt Boldy",
+   "team": "MIN",
+   "opp": "EDM",
+   "prob": 0.3818,
    "rank": 5,
-   "goals": 1,
-   "mood": null
+   "goals": 0,
+   "mood": "cold"
   },
   {
-   "name": "Bo Horvat",
-   "team": "NYI",
-   "opp": "COL",
-   "prob": 0.3179,
+   "name": "Sebastian Aho",
+   "team": "CAR",
+   "opp": "NYR",
+   "prob": 0.3658,
    "rank": 6,
+   "goals": 1,
+   "mood": "hot"
+  },
+  {
+   "name": "Cutter Gauthier",
+   "team": "ANA",
+   "opp": "OTT",
+   "prob": 0.364,
+   "rank": 7,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Timo Meier",
-   "team": "NJD",
-   "opp": "NYR",
-   "prob": 0.3063,
-   "rank": 7,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Brock Nelson",
-   "team": "COL",
-   "opp": "NYI",
-   "prob": 0.301,
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "CGY",
+   "prob": 0.3621,
    "rank": 8,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Artturi Lehkonen",
-   "team": "COL",
-   "opp": "NYI",
-   "prob": 0.2958,
+   "name": "Connor McDavid",
+   "team": "EDM",
+   "opp": "MIN",
+   "prob": 0.3557,
    "rank": 9,
-   "goals": 0,
+   "goals": 1,
    "mood": null
   },
   {
-   "name": "Brayden Point",
-   "team": "TBL",
-   "opp": "CBJ",
-   "prob": 0.2863,
+   "name": "Steven Stamkos",
+   "team": "NSH",
+   "opp": "CGY",
+   "prob": 0.3512,
    "rank": 10,
-   "goals": 0,
+   "goals": 1,
    "mood": null
   }
  ],
- "top10_hits": 2,
+ "top10_hits": 4,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Jack Hughes",
-     "team": "NJD",
-     "prob": 0.4027,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4334,
      "scored": false
     }
    ],
-   "prob": 0.4027,
+   "prob": 0.4334,
    "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Jack Hughes",
-     "team": "NJD",
-     "prob": 0.4027,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4334,
      "scored": false
     },
     {
-     "name": "Jake Guentzel",
-     "team": "TBL",
-     "prob": 0.3568,
+     "name": "Leon Draisaitl",
+     "team": "EDM",
+     "prob": 0.423,
      "scored": false
     }
    ],
-   "prob": 0.1437,
+   "prob": 0.1833,
    "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Jack Hughes",
-     "team": "NJD",
-     "prob": 0.4027,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4334,
      "scored": false
     },
     {
-     "name": "Jake Guentzel",
-     "team": "TBL",
-     "prob": 0.3568,
+     "name": "Leon Draisaitl",
+     "team": "EDM",
+     "prob": 0.423,
      "scored": false
     },
     {
-     "name": "Alex Tuch",
-     "team": "WSH",
-     "prob": 0.3548,
-     "scored": false
+     "name": "Kyle Connor",
+     "team": "WPG",
+     "prob": 0.4079,
+     "scored": true
     }
    ],
-   "prob": 0.051,
+   "prob": 0.0748,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Jonas Siegenthaler",
-   "team": "NJD",
-   "opp": "NYR",
-   "prob": 0.0457,
-   "rank": 129,
+   "name": "Brandon Carlo",
+   "team": "STL",
+   "opp": "COL",
+   "prob": 0.0442,
+   "rank": 344,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Arshdeep Bains",
-   "team": "VAN",
-   "opp": "WSH",
-   "prob": 0.0819,
-   "rank": 99,
+   "name": "Jayden Struble",
+   "team": "NSH",
+   "opp": "CGY",
+   "prob": 0.0527,
+   "rank": 319,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Filip Hronek",
-   "team": "VAN",
-   "opp": "WSH",
-   "prob": 0.1095,
-   "rank": 86,
+   "name": "Viljami Marjala",
+   "team": "EDM",
+   "opp": "MIN",
+   "prob": 0.061,
+   "rank": 304,
    "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 12,
-  "scored": 2,
-  "expected": 2.0
+  "n": 25,
+  "scored": 5,
+  "expected": 4.1
  },
  "cold": {
-  "n": 9,
-  "scored": 0,
-  "expected": 0.9
+  "n": 23,
+  "scored": 2,
+  "expected": 3.6
  },
  "history": [
   {
@@ -273,6 +297,11 @@
   {
    "date": "2026-12-07",
    "top10_hits": 2,
+   "solo": false
+  },
+  {
+   "date": "2026-12-08",
+   "top10_hits": 4,
    "solo": false
   }
  ]
