@@ -1,233 +1,225 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-07",
- "stage": "final",
+ "date": "2026-12-08",
+ "stage": "update",
  "games": [
   {
-   "away": "MIA",
-   "home": "IND"
+   "away": "BOS",
+   "home": "ATL"
   },
   {
-   "away": "CHA",
-   "home": "TOR"
-  },
-  {
-   "away": "BKN",
-   "home": "CHI"
-  },
-  {
-   "away": "GSW",
-   "home": "NOP"
+   "away": "SAS",
+   "home": "MEM"
   }
  ],
- "expected": 10.7,
- "actual": 10,
+ "expected": 5.4,
+ "actual": 5,
  "top10": [
   {
-   "name": "Scottie Barnes",
-   "team": "TOR",
-   "opp": "CHA",
-   "prob": 0.8443,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "MEM",
+   "prob": 0.9127,
    "rank": 1,
-   "pts": 54,
+   "pts": 35,
    "hit": true,
-   "mood": "hot"
+   "mood": null
   },
   {
-   "name": "Julius Randle",
-   "team": "BKN",
-   "opp": "CHI",
-   "prob": 0.6249,
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "opp": "ATL",
+   "prob": 0.779,
    "rank": 2,
-   "pts": 24,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Michael Porter Jr.",
-   "team": "BKN",
-   "opp": "CHI",
-   "prob": 0.6182,
-   "rank": 3,
-   "pts": 21,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Zion Williamson",
-   "team": "NOP",
-   "opp": "GSW",
-   "prob": 0.5929,
-   "rank": 4,
-   "pts": 29,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Bam Adebayo",
-   "team": "MIA",
-   "opp": "IND",
-   "prob": 0.5744,
-   "rank": 5,
-   "pts": 20,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Yaxel Lendeborg",
-   "team": "GSW",
-   "opp": "NOP",
-   "prob": 0.5603,
-   "rank": 6,
-   "pts": 8,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Pascal Siakam",
-   "team": "IND",
-   "opp": "MIA",
-   "prob": 0.5475,
-   "rank": 7,
-   "pts": 22,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Brandon Miller",
-   "team": "CHA",
-   "opp": "TOR",
-   "prob": 0.4356,
-   "rank": 8,
-   "pts": 18,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Brandin Podziemski",
-   "team": "GSW",
-   "opp": "NOP",
-   "prob": 0.3679,
-   "rank": 9,
-   "pts": 12,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Coby White",
-   "team": "CHA",
-   "opp": "TOR",
-   "prob": 0.3648,
-   "rank": 10,
-   "pts": 20,
-   "hit": true,
-   "mood": "hot"
-  }
- ],
- "top10_hits": 7,
- "tickets": {
-  "Solo": {
-   "players": [
-    {
-     "name": "Scottie Barnes",
-     "team": "TOR",
-     "prob": 0.8443,
-     "pts": 54,
-     "scored": true
-    }
-   ],
-   "prob": 0.8443,
-   "passed": true
-  },
-  "Duo": {
-   "players": [
-    {
-     "name": "Scottie Barnes",
-     "team": "TOR",
-     "prob": 0.8443,
-     "pts": 54,
-     "scored": true
-    },
-    {
-     "name": "Julius Randle",
-     "team": "BKN",
-     "prob": 0.6249,
-     "pts": 24,
-     "scored": true
-    }
-   ],
-   "prob": 0.5276,
-   "passed": true
-  },
-  "Trio": {
-   "players": [
-    {
-     "name": "Scottie Barnes",
-     "team": "TOR",
-     "prob": 0.8443,
-     "pts": 54,
-     "scored": true
-    },
-    {
-     "name": "Julius Randle",
-     "team": "BKN",
-     "prob": 0.6249,
-     "pts": 24,
-     "scored": true
-    },
-    {
-     "name": "Zion Williamson",
-     "team": "NOP",
-     "prob": 0.5929,
-     "pts": 29,
-     "scored": true
-    }
-   ],
-   "prob": 0.3128,
-   "passed": true
-  }
- },
- "surprises": [
-  {
-   "name": "Danny Wolf",
-   "team": "BKN",
-   "opp": "CHI",
-   "prob": 0.0394,
-   "rank": 44,
-   "pts": 22,
-   "hit": true,
-   "mood": "cold"
-  },
-  {
-   "name": "Tyrese Haliburton",
-   "team": "IND",
-   "opp": "MIA",
-   "prob": 0.2078,
-   "rank": 19,
    "pts": 33,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Naz Reid",
-   "team": "CHA",
-   "opp": "TOR",
-   "prob": 0.329,
-   "rank": 12,
-   "pts": 24,
+   "name": "Jalen Johnson",
+   "team": "ATL",
+   "opp": "BOS",
+   "prob": 0.5342,
+   "rank": 3,
+   "pts": 14,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "BOS",
+   "prob": 0.429,
+   "rank": 4,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Dylan Harper",
+   "team": "SAS",
+   "opp": "MEM",
+   "prob": 0.3776,
+   "rank": 5,
+   "pts": 5,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Cedric Coward",
+   "team": "MEM",
+   "opp": "SAS",
+   "prob": 0.3341,
+   "rank": 6,
+   "pts": 17,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "MEM",
+   "prob": 0.3164,
+   "rank": 7,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Paul George",
+   "team": "BOS",
+   "opp": "ATL",
+   "prob": 0.3123,
+   "rank": 8,
+   "pts": 9,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Cam Spencer",
+   "team": "MEM",
+   "opp": "SAS",
+   "prob": 0.1923,
+   "rank": 9,
+   "pts": 15,
+   "hit": false,
+   "mood": "hot"
+  },
+  {
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "opp": "ATL",
+   "prob": 0.1556,
+   "rank": 10,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  }
+ ],
+ "top10_hits": 5,
+ "tickets": {
+  "Solo": {
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9127,
+     "pts": 35,
+     "scored": true
+    }
+   ],
+   "prob": 0.9127,
+   "passed": true
+  },
+  "Duo": {
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9127,
+     "pts": 35,
+     "scored": true
+    },
+    {
+     "name": "Jayson Tatum",
+     "team": "BOS",
+     "prob": 0.779,
+     "pts": 33,
+     "scored": true
+    }
+   ],
+   "prob": 0.711,
+   "passed": true
+  },
+  "Trio": {
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9127,
+     "pts": 35,
+     "scored": true
+    },
+    {
+     "name": "Jayson Tatum",
+     "team": "BOS",
+     "prob": 0.779,
+     "pts": 33,
+     "scored": true
+    },
+    {
+     "name": "Jalen Johnson",
+     "team": "ATL",
+     "prob": 0.5342,
+     "pts": 14,
+     "scored": false
+    }
+   ],
+   "prob": 0.3798,
+   "passed": false
+  }
+ },
+ "surprises": [
+  {
+   "name": "Payton Pritchard",
+   "team": "BOS",
+   "opp": "ATL",
+   "prob": 0.1556,
+   "rank": 10,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "MEM",
+   "prob": 0.3164,
+   "rank": 7,
+   "pts": 20,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "BOS",
+   "prob": 0.429,
+   "rank": 4,
+   "pts": 20,
    "hit": true,
    "mood": null
   }
  ],
  "hot": {
-  "n": 10,
-  "scored": 2,
-  "expected": 1.6
+  "n": 2,
+  "scored": 0,
+  "expected": 0.2
  },
  "cold": {
-  "n": 7,
-  "scored": 1,
+  "n": 3,
+  "scored": 0,
   "expected": 0.1
  },
  "history": [
@@ -279,6 +271,11 @@
   {
    "date": "2026-12-07",
    "top10_hits": 7,
+   "solo": true
+  },
+  {
+   "date": "2026-12-08",
+   "top10_hits": 5,
    "solo": true
   }
  ]
