@@ -59,79 +59,79 @@
   "duel": null
  },
  "last_night": {
-  "date": "2026-12-08",
+  "date": "2026-12-10",
   "top": [
    {
-    "name": "Victor Wembanyama",
-    "prob": 0.9127,
+    "name": "Shai Gilgeous-Alexander",
+    "prob": 0.9114,
     "scored": true,
-    "pts": 35
+    "pts": 25
    },
    {
-    "name": "Jayson Tatum",
-    "prob": 0.779,
+    "name": "Giannis Antetokounmpo",
+    "prob": 0.8764,
     "scored": true,
-    "pts": 33
+    "pts": 21
    },
    {
-    "name": "Jalen Johnson",
-    "prob": 0.5342,
-    "scored": false,
-    "pts": 14
-   },
-   {
-    "name": "Nickeil Alexander-Walker",
-    "prob": 0.429,
+    "name": "Scottie Barnes",
+    "prob": 0.8641,
     "scored": true,
-    "pts": 20
+    "pts": 27
    },
    {
-    "name": "Dylan Harper",
-    "prob": 0.3776,
-    "scored": false,
-    "pts": 5
+    "name": "Austin Reaves",
+    "prob": 0.7896,
+    "scored": true,
+    "pts": 34
+   },
+   {
+    "name": "Jalen Brunson",
+    "prob": 0.7875,
+    "scored": true,
+    "pts": 22
    }
   ]
  },
- "nights": 11,
- "n": 1218,
- "top10_hits": 6.73,
+ "nights": 12,
+ "n": 1487,
+ "top10_hits": 6.83,
  "calibration": [
   {
    "bin": "5–20 %",
-   "pred": 0.103,
-   "obs": 0.129,
-   "n": 311
+   "pred": 0.102,
+   "obs": 0.125,
+   "n": 377
   },
   {
    "bin": "20–35 %",
-   "pred": 0.277,
-   "obs": 0.449,
-   "n": 89
+   "pred": 0.275,
+   "obs": 0.431,
+   "n": 109
   },
   {
    "bin": "35–50 %",
-   "pred": 0.427,
-   "obs": 0.429,
-   "n": 56
+   "pred": 0.425,
+   "obs": 0.472,
+   "n": 72
   },
   {
    "bin": "50–65 %",
-   "pred": 0.571,
-   "obs": 0.585,
-   "n": 53
+   "pred": 0.57,
+   "obs": 0.6,
+   "n": 65
   },
   {
    "bin": "65–80 %",
    "pred": 0.72,
-   "obs": 0.821,
-   "n": 28
+   "obs": 0.784,
+   "n": 37
   },
   {
    "bin": "80 %+",
-   "pred": 0.875,
-   "obs": 0.875,
-   "n": 24
+   "pred": 0.876,
+   "obs": 0.889,
+   "n": 27
   }
  ]
 }
