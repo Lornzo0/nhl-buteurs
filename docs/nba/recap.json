@@ -1,257 +1,244 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-12",
- "stage": "preview",
+ "date": "2026-12-13",
+ "stage": "final",
  "games": [
   {
-   "away": "MIL",
-   "home": "MEM"
+   "away": "BOS",
+   "home": "BKN"
   },
   {
-   "away": "CHA",
-   "home": "WAS"
+   "away": "TOR",
+   "home": "OKC"
   },
   {
-   "away": "ORL",
-   "home": "PHI"
+   "away": "DET",
+   "home": "IND"
   },
   {
-   "away": "GSW",
-   "home": "CLE"
+   "away": "HOU",
+   "home": "CHI"
   },
   {
-   "away": "NYK",
-   "home": "MIA"
+   "away": "LAC",
+   "home": "SAS"
   },
   {
-   "away": "MIN",
-   "home": "PHX"
-  },
-  {
-   "away": "DEN",
-   "home": "UTA"
-  },
-  {
-   "away": "ATL",
-   "home": "POR"
+   "away": "NOP",
+   "home": "SAC"
   }
  ],
- "expected": 23.2,
- "actual": 29,
+ "expected": 15.8,
+ "actual": 17,
  "top10": [
   {
-   "name": "Jalen Brunson",
-   "team": "NYK",
-   "opp": "MIA",
-   "prob": 0.8349,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "LAC",
+   "prob": 0.9399,
    "rank": 1,
-   "pts": 24,
+   "pts": 46,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "opp": "NYK",
-   "prob": 0.8003,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "TOR",
+   "prob": 0.906,
    "rank": 2,
+   "pts": 32,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "opp": "BKN",
+   "prob": 0.8465,
+   "rank": 3,
+   "pts": 36,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "opp": "OKC",
+   "prob": 0.7946,
+   "rank": 4,
+   "pts": 24,
+   "hit": true,
+   "mood": "hot"
+  },
+  {
+   "name": "Darius Acuff Jr.",
+   "team": "SAC",
+   "opp": "NOP",
+   "prob": 0.7921,
+   "rank": 5,
+   "pts": 36,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Kevin Durant",
+   "team": "HOU",
+   "opp": "CHI",
+   "prob": 0.6751,
+   "rank": 6,
+   "pts": 26,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Zion Williamson",
+   "team": "NOP",
+   "opp": "SAC",
+   "prob": 0.6089,
+   "rank": 7,
    "pts": 23,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Jamal Murray",
-   "team": "DEN",
-   "opp": "UTA",
-   "prob": 0.7276,
-   "rank": 3,
-   "pts": 31,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Deni Avdija",
-   "team": "POR",
-   "opp": "ATL",
-   "prob": 0.726,
-   "rank": 4,
-   "pts": 25,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Anthony Davis",
-   "team": "WAS",
-   "opp": "CHA",
-   "prob": 0.7169,
-   "rank": 5,
-   "pts": 12,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Nikola Jokic",
-   "team": "DEN",
-   "opp": "UTA",
-   "prob": 0.6631,
-   "rank": 6,
-   "pts": 19,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Franz Wagner",
-   "team": "ORL",
-   "opp": "PHI",
-   "prob": 0.659,
-   "rank": 7,
+   "name": "Alperen Sengun",
+   "team": "HOU",
+   "opp": "CHI",
+   "prob": 0.5897,
+   "rank": 8,
    "pts": 18,
    "hit": false,
    "mood": null
   },
   {
-   "name": "Karl-Anthony Towns",
-   "team": "NYK",
-   "opp": "MIA",
-   "prob": 0.6219,
-   "rank": 8,
-   "pts": 15,
+   "name": "Pascal Siakam",
+   "team": "IND",
+   "opp": "DET",
+   "prob": 0.5553,
+   "rank": 9,
+   "pts": 19,
    "hit": false,
    "mood": null
   },
   {
-   "name": "Devin Booker",
-   "team": "PHX",
-   "opp": "MIN",
-   "prob": 0.6158,
-   "rank": 9,
-   "pts": 22,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Donovan Mitchell",
-   "team": "CLE",
-   "opp": "GSW",
-   "prob": 0.613,
+   "name": "Julius Randle",
+   "team": "BKN",
+   "opp": "BOS",
+   "prob": 0.5197,
    "rank": 10,
-   "pts": 38,
+   "pts": 26,
    "hit": true,
    "mood": null
   }
  ],
- "top10_hits": 6,
+ "top10_hits": 8,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Jalen Brunson",
-     "team": "NYK",
-     "prob": 0.8349,
-     "pts": 24,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9399,
+     "pts": 46,
      "scored": true
     }
    ],
-   "prob": 0.8349,
+   "prob": 0.9399,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Jalen Brunson",
-     "team": "NYK",
-     "prob": 0.8349,
-     "pts": 24,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9399,
+     "pts": 46,
      "scored": true
     },
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8003,
-     "pts": 23,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.906,
+     "pts": 32,
      "scored": true
     }
    ],
-   "prob": 0.6682,
+   "prob": 0.8515,
    "passed": true
   },
   "Trio": {
    "players": [
     {
-     "name": "Jalen Brunson",
-     "team": "NYK",
-     "prob": 0.8349,
-     "pts": 24,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9399,
+     "pts": 46,
      "scored": true
     },
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8003,
-     "pts": 23,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.906,
+     "pts": 32,
      "scored": true
     },
     {
-     "name": "Jamal Murray",
-     "team": "DEN",
-     "prob": 0.7276,
-     "pts": 31,
+     "name": "Jayson Tatum",
+     "team": "BOS",
+     "prob": 0.8465,
+     "pts": 36,
      "scored": true
     }
    ],
-   "prob": 0.4862,
+   "prob": 0.7208,
    "passed": true
   }
  },
  "surprises": [
   {
-   "name": "Zyon Pullin",
-   "team": "MIN",
-   "opp": "PHX",
-   "prob": 0.0037,
-   "rank": 149,
-   "pts": 25,
-   "hit": true,
-   "mood": "hot"
-  },
-  {
-   "name": "Jalen Suggs",
-   "team": "ORL",
-   "opp": "PHI",
-   "prob": 0.0443,
-   "rank": 83,
-   "pts": 22,
+   "name": "Ivica Zubac",
+   "team": "IND",
+   "opp": "DET",
+   "prob": 0.0378,
+   "rank": 66,
+   "pts": 28,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Evan Mobley",
-   "team": "CLE",
-   "opp": "GSW",
-   "prob": 0.1049,
-   "rank": 59,
-   "pts": 25,
+   "name": "Ja'Kobe Walter",
+   "team": "TOR",
+   "opp": "OKC",
+   "prob": 0.0476,
+   "rank": 60,
+   "pts": 21,
    "hit": true,
-   "mood": "cold"
+   "mood": null
+  },
+  {
+   "name": "Aaron Nesmith",
+   "team": "IND",
+   "opp": "DET",
+   "prob": 0.0571,
+   "rank": 54,
+   "pts": 32,
+   "hit": true,
+   "mood": null
   }
  ],
  "hot": {
-  "n": 15,
-  "scored": 3,
-  "expected": 1.6
+  "n": 7,
+  "scored": 1,
+  "expected": 1.1
  },
  "cold": {
-  "n": 25,
-  "scored": 1,
-  "expected": 0.6
+  "n": 8,
+  "scored": 0,
+  "expected": 0.1
  },
  "history": [
-  {
-   "date": "2026-11-28",
-   "top10_hits": 5,
-   "solo": true
-  },
   {
    "date": "2026-11-29",
    "top10_hits": 9,
@@ -315,6 +302,11 @@
   {
    "date": "2026-12-12",
    "top10_hits": 6,
+   "solo": true
+  },
+  {
+   "date": "2026-12-13",
+   "top10_hits": 8,
    "solo": true
   }
  ]
