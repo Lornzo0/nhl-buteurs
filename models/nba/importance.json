@@ -2,25 +2,20 @@
  {
   "param": "Rôle offensif",
   "group": "player",
-  "share": 51.6
+  "share": 51.7
  },
  {
   "param": "Niveau habituel",
   "group": "player",
-  "share": 37.6
+  "share": 37.9
  },
  {
   "param": "Confiance & séries",
   "group": "player",
-  "share": 1.3
+  "share": 1.2
  },
  {
   "param": "Lancers francs provoqués",
-  "group": "player",
-  "share": 1.1
- },
- {
-  "param": "Minutes projetées",
   "group": "player",
   "share": 1.1
  },
@@ -30,19 +25,19 @@
   "share": 1.0
  },
  {
+  "param": "Minutes projetées",
+  "group": "player",
+  "share": 1.0
+ },
+ {
+  "param": "Régularité à 20+",
+  "group": "player",
+  "share": 0.9
+ },
+ {
   "param": "Forme récente",
   "group": "player",
-  "share": 0.8
- },
- {
-  "param": "Absences dans l'équipe",
-  "group": "ctx",
   "share": 0.7
- },
- {
-  "param": "Défense adverse",
-  "group": "opp",
-  "share": 0.6
  },
  {
   "param": "Rythme de l'adversaire",
@@ -50,7 +45,7 @@
   "share": 0.6
  },
  {
-  "param": "Historique face-à-face",
+  "param": "Absences dans l'équipe",
   "group": "ctx",
   "share": 0.6
  },
@@ -60,18 +55,23 @@
   "share": 0.5
  },
  {
-  "param": "Régularité à 20+",
-  "group": "player",
+  "param": "Défense adverse",
+  "group": "opp",
   "share": 0.5
  },
  {
-  "param": "Écart de niveau (risque de blowout)",
+  "param": "Historique face-à-face",
   "group": "ctx",
   "share": 0.5
  },
  {
   "param": "Expérience",
   "group": "player",
+  "share": 0.4
+ },
+ {
+  "param": "Écart de niveau (risque de blowout)",
+  "group": "ctx",
   "share": 0.4
  },
  {
@@ -82,7 +82,7 @@
  {
   "param": "Déplacement",
   "group": "ctx",
-  "share": 0.3
+  "share": 0.2
  },
  {
   "param": "Retour de blessure",
