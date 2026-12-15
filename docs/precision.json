@@ -51,69 +51,69 @@
    "min_child_samples": 500
   },
   "duel": {
-   "n": 3394,
-   "challenger": 0.3968,
-   "champion": 0.3973,
-   "winner": "challenger"
+   "n": 5032,
+   "challenger": 0.4007,
+   "champion": 0.4005,
+   "winner": "champion"
   }
  },
  "last_night": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "top": [
    {
-    "name": "Cutter Gauthier",
-    "prob": 0.391,
-    "scored": true
-   },
-   {
-    "name": "Jake Guentzel",
-    "prob": 0.3819,
-    "scored": true
-   },
-   {
-    "name": "Sebastian Aho",
-    "prob": 0.3608,
+    "name": "Leon Draisaitl",
+    "prob": 0.4326,
     "scored": false
    },
    {
-    "name": "Auston Matthews",
-    "prob": 0.3397,
+    "name": "Macklin Celebrini",
+    "prob": 0.4127,
+    "scored": false
+   },
+   {
+    "name": "Tage Thompson",
+    "prob": 0.3634,
+    "scored": false
+   },
+   {
+    "name": "Connor McDavid",
+    "prob": 0.3533,
     "scored": true
    },
    {
-    "name": "Beckett Sennecke",
-    "prob": 0.3385,
+    "name": "Sam Reinhart",
+    "prob": 0.3372,
     "scored": false
    }
   ]
  },
- "nights": 19,
- "n": 5367,
- "top10_hits": 4.05,
+ "nights": 20,
+ "n": 5545,
+ "top10_hits": 4.0,
  "calibration": [
   {
    "bin": "5–15 %",
    "pred": 0.097,
-   "obs": 0.089,
-   "n": 2345
+   "obs": 0.088,
+   "n": 2418
   },
   {
    "bin": "15–25 %",
    "pred": 0.196,
-   "obs": 0.19,
-   "n": 1507
+   "obs": 0.189,
+   "n": 1565
   },
   {
    "bin": "25–35 %",
    "pred": 0.287,
-   "obs": 0.286,
-   "n": 725
+   "obs": 0.289,
+   "n": 751
   },
   {
    "bin": "35–45 %",
    "pred": 0.384,
-   "obs": 0.384,
-   "n": 164
+   "obs": 0.381,
+   "n": 168
   }
  ]
 }

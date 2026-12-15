@@ -1,220 +1,219 @@
 {
- "date": "2026-12-13",
- "stage": "update",
+ "date": "2026-12-14",
+ "stage": "preview",
  "games": [
   {
-   "away": "BOS",
-   "home": "CAR"
+   "away": "BUF",
+   "home": "OTT"
   },
   {
-   "away": "CBJ",
-   "home": "NYR"
+   "away": "FLA",
+   "home": "PHI"
   },
   {
-   "away": "ANA",
-   "home": "TOR"
+   "away": "EDM",
+   "home": "MTL"
   },
   {
-   "away": "TBL",
-   "home": "STL"
+   "away": "UTA",
+   "home": "COL"
+  },
+  {
+   "away": "VAN",
+   "home": "SJS"
   }
  ],
- "expected": 21.6,
- "actual": 21,
+ "expected": 27.9,
+ "actual": 26,
  "top10": [
   {
-   "name": "Cutter Gauthier",
-   "team": "ANA",
-   "opp": "TOR",
-   "prob": 0.391,
+   "name": "Leon Draisaitl",
+   "team": "EDM",
+   "opp": "MTL",
+   "prob": 0.4326,
    "rank": 1,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Jake Guentzel",
-   "team": "TBL",
-   "opp": "STL",
-   "prob": 0.3819,
+   "name": "Macklin Celebrini",
+   "team": "SJS",
+   "opp": "VAN",
+   "prob": 0.4127,
    "rank": 2,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Sebastian Aho",
-   "team": "CAR",
-   "opp": "BOS",
-   "prob": 0.3608,
+   "name": "Tage Thompson",
+   "team": "BUF",
+   "opp": "OTT",
+   "prob": 0.3634,
    "rank": 3,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Auston Matthews",
-   "team": "TOR",
-   "opp": "ANA",
-   "prob": 0.3397,
+   "name": "Connor McDavid",
+   "team": "EDM",
+   "opp": "MTL",
+   "prob": 0.3533,
    "rank": 4,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Beckett Sennecke",
-   "team": "ANA",
-   "opp": "TOR",
-   "prob": 0.3385,
+   "name": "Sam Reinhart",
+   "team": "FLA",
+   "opp": "PHI",
+   "prob": 0.3372,
    "rank": 5,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Seth Jarvis",
-   "team": "CAR",
-   "opp": "BOS",
-   "prob": 0.3113,
+   "name": "Cole Caufield",
+   "team": "MTL",
+   "opp": "EDM",
+   "prob": 0.3283,
    "rank": 6,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Jackson Blake",
-   "team": "CAR",
-   "opp": "BOS",
-   "prob": 0.3054,
+   "name": "Will Smith",
+   "team": "SJS",
+   "opp": "VAN",
+   "prob": 0.3282,
    "rank": 7,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Brayden Point",
-   "team": "TBL",
-   "opp": "STL",
-   "prob": 0.3029,
-   "rank": 8,
    "goals": 2,
    "mood": null
   },
   {
-   "name": "Logan Stankoven",
-   "team": "CAR",
-   "opp": "BOS",
-   "prob": 0.3028,
-   "rank": 9,
-   "goals": 1,
+   "name": "Brady Tkachuk",
+   "team": "FLA",
+   "opp": "PHI",
+   "prob": 0.3212,
+   "rank": 8,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Kirill Marchenko",
-   "team": "TOR",
-   "opp": "ANA",
-   "prob": 0.2932,
+   "name": "Jack Quinn",
+   "team": "BUF",
+   "opp": "OTT",
+   "prob": 0.3191,
+   "rank": 9,
+   "goals": 1,
+   "mood": "hot"
+  },
+  {
+   "name": "Martin Necas",
+   "team": "COL",
+   "opp": "UTA",
+   "prob": 0.3187,
    "rank": 10,
    "goals": 0,
    "mood": null
   }
  ],
- "top10_hits": 6,
+ "top10_hits": 3,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Cutter Gauthier",
-     "team": "ANA",
-     "prob": 0.391,
-     "scored": true
+     "name": "Leon Draisaitl",
+     "team": "EDM",
+     "prob": 0.4326,
+     "scored": false
     }
    ],
-   "prob": 0.391,
-   "passed": true
+   "prob": 0.4326,
+   "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Cutter Gauthier",
-     "team": "ANA",
-     "prob": 0.391,
-     "scored": true
+     "name": "Leon Draisaitl",
+     "team": "EDM",
+     "prob": 0.4326,
+     "scored": false
     },
     {
-     "name": "Jake Guentzel",
-     "team": "TBL",
-     "prob": 0.3819,
-     "scored": true
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4127,
+     "scored": false
     }
    ],
-   "prob": 0.1493,
-   "passed": true
+   "prob": 0.1785,
+   "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Cutter Gauthier",
-     "team": "ANA",
-     "prob": 0.391,
-     "scored": true
+     "name": "Leon Draisaitl",
+     "team": "EDM",
+     "prob": 0.4326,
+     "scored": false
     },
     {
-     "name": "Jake Guentzel",
-     "team": "TBL",
-     "prob": 0.3819,
-     "scored": true
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4127,
+     "scored": false
     },
     {
-     "name": "Sebastian Aho",
-     "team": "CAR",
-     "prob": 0.3608,
+     "name": "Tage Thompson",
+     "team": "BUF",
+     "prob": 0.3634,
      "scored": false
     }
    ],
-   "prob": 0.0539,
+   "prob": 0.0649,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Ryan McDonagh",
-   "team": "TBL",
-   "opp": "STL",
-   "prob": 0.0452,
-   "rank": 138,
+   "name": "Luke Schenn",
+   "team": "VAN",
+   "opp": "SJS",
+   "prob": 0.0377,
+   "rank": 176,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Marat Khusnutdinov",
-   "team": "BOS",
-   "opp": "CAR",
-   "prob": 0.1368,
-   "rank": 67,
-   "goals": 1,
-   "mood": null
+   "name": "Dmitri Simashev",
+   "team": "UTA",
+   "opp": "COL",
+   "prob": 0.0913,
+   "rank": 120,
+   "goals": 2,
+   "mood": "hot"
   },
   {
-   "name": "William Carrier",
-   "team": "CAR",
-   "opp": "BOS",
-   "prob": 0.1395,
-   "rank": 66,
+   "name": "Luca Cagnoni",
+   "team": "SJS",
+   "opp": "VAN",
+   "prob": 0.1091,
+   "rank": 106,
    "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 9,
-  "scored": 1,
-  "expected": 1.5
+  "n": 11,
+  "scored": 4,
+  "expected": 2.2
  },
  "cold": {
-  "n": 5,
-  "scored": 0,
-  "expected": 0.8
+  "n": 14,
+  "scored": 2,
+  "expected": 1.9
  },
  "history": [
-  {
-   "date": "2026-11-29",
-   "top10_hits": 3,
-   "solo": false
-  },
   {
    "date": "2026-11-30",
    "top10_hits": 1,
@@ -279,6 +278,11 @@
    "date": "2026-12-13",
    "top10_hits": 6,
    "solo": true
+  },
+  {
+   "date": "2026-12-14",
+   "top10_hits": 3,
+   "solo": false
   }
  ]
 }
