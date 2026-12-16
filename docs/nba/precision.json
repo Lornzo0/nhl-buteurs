@@ -64,79 +64,79 @@
   }
  },
  "last_night": {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "top": [
    {
-    "name": "Giannis Antetokounmpo",
-    "prob": 0.8706,
+    "name": "Victor Wembanyama",
+    "prob": 0.9257,
     "scored": true,
-    "pts": 28
+    "pts": 39
    },
    {
-    "name": "Scottie Barnes",
-    "prob": 0.8528,
+    "name": "Deni Avdija",
+    "prob": 0.7459,
     "scored": true,
-    "pts": 29
+    "pts": 25
    },
    {
-    "name": "Jayson Tatum",
-    "prob": 0.8285,
-    "scored": false,
-    "pts": null
-   },
-   {
-    "name": "Austin Reaves",
-    "prob": 0.8103,
+    "name": "Nikola Jokic",
+    "prob": 0.7098,
     "scored": true,
-    "pts": 31
+    "pts": 30
    },
    {
-    "name": "Jalen Brunson",
-    "prob": 0.7495,
-    "scored": false,
-    "pts": 17
+    "name": "Jamal Murray",
+    "prob": 0.622,
+    "scored": true,
+    "pts": 20
+   },
+   {
+    "name": "Donovan Mitchell",
+    "prob": 0.557,
+    "scored": true,
+    "pts": 23
    }
   ]
  },
- "nights": 16,
- "n": 2014,
- "top10_hits": 6.56,
+ "nights": 17,
+ "n": 2056,
+ "top10_hits": 6.65,
  "calibration": [
   {
    "bin": "5–20 %",
    "pred": 0.103,
-   "obs": 0.123,
-   "n": 495
+   "obs": 0.12,
+   "n": 507
   },
   {
    "bin": "20–35 %",
    "pred": 0.272,
-   "obs": 0.437,
-   "n": 158
+   "obs": 0.44,
+   "n": 159
   },
   {
    "bin": "35–50 %",
    "pred": 0.423,
-   "obs": 0.454,
-   "n": 97
+   "obs": 0.459,
+   "n": 98
   },
   {
    "bin": "50–65 %",
    "pred": 0.569,
-   "obs": 0.593,
-   "n": 86
+   "obs": 0.607,
+   "n": 89
   },
   {
    "bin": "65–80 %",
    "pred": 0.72,
-   "obs": 0.72,
-   "n": 50
+   "obs": 0.731,
+   "n": 52
   },
   {
    "bin": "80 %+",
-   "pred": 0.873,
-   "obs": 0.917,
-   "n": 36
+   "pred": 0.874,
+   "obs": 0.919,
+   "n": 37
   }
  ]
 }

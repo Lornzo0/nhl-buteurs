@@ -1,269 +1,228 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-14",
+ "date": "2026-12-15",
  "stage": "preview",
  "games": [
   {
-   "away": "TOR",
-   "home": "CHA"
+   "away": "SAS",
+   "home": "CLE"
   },
   {
-   "away": "BKN",
-   "home": "DET"
-  },
-  {
-   "away": "PHI",
-   "home": "ORL"
-  },
-  {
-   "away": "WAS",
-   "home": "BOS"
-  },
-  {
-   "away": "MIA",
-   "home": "CHI"
-  },
-  {
-   "away": "MIL",
-   "home": "DAL"
-  },
-  {
-   "away": "GSW",
-   "home": "MEM"
-  },
-  {
-   "away": "NYK",
-   "home": "HOU"
-  },
-  {
-   "away": "ATL",
-   "home": "PHX"
-  },
-  {
-   "away": "MIN",
-   "home": "UTA"
-  },
-  {
-   "away": "NOP",
-   "home": "LAL"
+   "away": "DEN",
+   "home": "POR"
   }
  ],
- "expected": 27.0,
- "actual": 33,
+ "expected": 6.2,
+ "actual": 8,
  "top10": [
   {
-   "name": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "opp": "CHI",
-   "prob": 0.8706,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "CLE",
+   "prob": 0.9257,
    "rank": 1,
-   "pts": 28,
+   "pts": 39,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Scottie Barnes",
-   "team": "TOR",
-   "opp": "CHA",
-   "prob": 0.8528,
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "DEN",
+   "prob": 0.7459,
    "rank": 2,
-   "pts": 29,
-   "hit": true,
-   "mood": "hot"
-  },
-  {
-   "name": "Austin Reaves",
-   "team": "LAL",
-   "opp": "NOP",
-   "prob": 0.8103,
-   "rank": 4,
-   "pts": 31,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Jalen Brunson",
-   "team": "NYK",
-   "opp": "HOU",
-   "prob": 0.7495,
-   "rank": 5,
-   "pts": 17,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Devin Booker",
-   "team": "PHX",
-   "opp": "ATL",
-   "prob": 0.7219,
-   "rank": 6,
-   "pts": 33,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Cooper Flagg",
-   "team": "DAL",
-   "opp": "MIL",
-   "prob": 0.7167,
-   "rank": 7,
-   "pts": 35,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Tyrese Maxey",
-   "team": "PHI",
-   "opp": "ORL",
-   "prob": 0.7069,
-   "rank": 8,
-   "pts": 15,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Nickeil Alexander-Walker",
-   "team": "ATL",
-   "opp": "PHX",
-   "prob": 0.6323,
-   "rank": 9,
-   "pts": 15,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Anthony Davis",
-   "team": "WAS",
-   "opp": "BOS",
-   "prob": 0.6161,
-   "rank": 10,
    "pts": 25,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Zion Williamson",
-   "team": "NOP",
-   "opp": "LAL",
-   "prob": 0.6124,
-   "rank": 11,
-   "pts": 24,
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "opp": "POR",
+   "prob": 0.7098,
+   "rank": 3,
+   "pts": 30,
    "hit": true,
    "mood": null
-  }
- ],
- "top10_hits": 7,
- "tickets": {
-  "Solo": {
-   "players": [
-    {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8706,
-     "pts": 28,
-     "scored": true
-    }
-   ],
-   "prob": 0.8706,
-   "passed": true
   },
-  "Duo": {
-   "players": [
-    {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8706,
-     "pts": 28,
-     "scored": true
-    },
-    {
-     "name": "Scottie Barnes",
-     "team": "TOR",
-     "prob": 0.8528,
-     "pts": 29,
-     "scored": true
-    }
-   ],
-   "prob": 0.7424,
-   "passed": true
-  },
-  "Trio": {
-   "players": [
-    {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8706,
-     "pts": 28,
-     "scored": true
-    },
-    {
-     "name": "Scottie Barnes",
-     "team": "TOR",
-     "prob": 0.8528,
-     "pts": 29,
-     "scored": true
-    },
-    {
-     "name": "Austin Reaves",
-     "team": "LAL",
-     "prob": 0.8103,
-     "pts": 31,
-     "scored": true
-    }
-   ],
-   "prob": 0.6016,
-   "passed": true
-  }
- },
- "surprises": [
   {
-   "name": "Luka Garza",
-   "team": "BOS",
-   "opp": "WAS",
-   "prob": 0.0112,
-   "rank": 160,
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "opp": "POR",
+   "prob": 0.622,
+   "rank": 4,
    "pts": 20,
    "hit": true,
-   "mood": "cold"
+   "mood": null
   },
   {
-   "name": "Noah Clowney",
-   "team": "BKN",
-   "opp": "DET",
-   "prob": 0.0286,
-   "rank": 127,
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "SAS",
+   "prob": 0.557,
+   "rank": 5,
+   "pts": 23,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Ja Morant",
+   "team": "POR",
+   "opp": "DEN",
+   "prob": 0.5117,
+   "rank": 6,
    "pts": 21,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Brandon Williams",
-   "team": "GSW",
-   "opp": "MEM",
-   "prob": 0.0287,
-   "rank": 126,
-   "pts": 22,
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "CLE",
+   "prob": 0.4076,
+   "rank": 7,
+   "pts": 23,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "James Harden",
+   "team": "CLE",
+   "opp": "SAS",
+   "prob": 0.3034,
+   "rank": 9,
+   "pts": 24,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Toumani Camara",
+   "team": "POR",
+   "opp": "DEN",
+   "prob": 0.1963,
+   "rank": 10,
+   "pts": 13,
+   "hit": false,
+   "mood": "hot"
+  },
+  {
+   "name": "Scoot Henderson",
+   "team": "POR",
+   "opp": "DEN",
+   "prob": 0.1617,
+   "rank": 11,
+   "pts": 11,
+   "hit": false,
+   "mood": null
+  }
+ ],
+ "top10_hits": 8,
+ "tickets": {
+  "Solo": {
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9257,
+     "pts": 39,
+     "scored": true
+    }
+   ],
+   "prob": 0.9257,
+   "passed": true
+  },
+  "Duo": {
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9257,
+     "pts": 39,
+     "scored": true
+    },
+    {
+     "name": "Deni Avdija",
+     "team": "POR",
+     "prob": 0.7459,
+     "pts": 25,
+     "scored": true
+    }
+   ],
+   "prob": 0.6905,
+   "passed": true
+  },
+  "Trio": {
+   "players": [
+    {
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9257,
+     "pts": 39,
+     "scored": true
+    },
+    {
+     "name": "Deni Avdija",
+     "team": "POR",
+     "prob": 0.7459,
+     "pts": 25,
+     "scored": true
+    },
+    {
+     "name": "Nikola Jokic",
+     "team": "DEN",
+     "prob": 0.7098,
+     "pts": 30,
+     "scored": true
+    }
+   ],
+   "prob": 0.4901,
+   "passed": true
+  }
+ },
+ "surprises": [
+  {
+   "name": "James Harden",
+   "team": "CLE",
+   "opp": "SAS",
+   "prob": 0.3034,
+   "rank": 9,
+   "pts": 24,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Stephon Castle",
+   "team": "SAS",
+   "opp": "CLE",
+   "prob": 0.4076,
+   "rank": 7,
+   "pts": 23,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Ja Morant",
+   "team": "POR",
+   "opp": "DEN",
+   "prob": 0.5117,
+   "rank": 6,
+   "pts": 21,
    "hit": true,
    "mood": null
   }
  ],
  "hot": {
-  "n": 31,
-  "scored": 6,
-  "expected": 4.3
+  "n": 1,
+  "scored": 0,
+  "expected": 0.2
  },
  "cold": {
-  "n": 27,
-  "scored": 2,
-  "expected": 1.1
+  "n": 4,
+  "scored": 0,
+  "expected": 0.2
  },
  "history": [
-  {
-   "date": "2026-11-30",
-   "top10_hits": 8,
-   "solo": true
-  },
   {
    "date": "2026-12-01",
    "top10_hits": 7,
@@ -327,6 +286,11 @@
   {
    "date": "2026-12-14",
    "top10_hits": 7,
+   "solo": true
+  },
+  {
+   "date": "2026-12-15",
+   "top10_hits": 8,
    "solo": true
   }
  ]
