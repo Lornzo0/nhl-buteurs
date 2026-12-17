@@ -1,233 +1,272 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-15",
- "stage": "preview",
+ "date": "2026-12-16",
+ "stage": "final",
  "games": [
   {
-   "away": "SAS",
-   "home": "CLE"
+   "away": "WAS",
+   "home": "BOS"
   },
   {
-   "away": "DEN",
-   "home": "POR"
+   "away": "LAC",
+   "home": "CHA"
+  },
+  {
+   "away": "PHX",
+   "home": "DET"
+  },
+  {
+   "away": "GSW",
+   "home": "IND"
+  },
+  {
+   "away": "CLE",
+   "home": "ORL"
+  },
+  {
+   "away": "DAL",
+   "home": "BKN"
+  },
+  {
+   "away": "SAS",
+   "home": "TOR"
+  },
+  {
+   "away": "UTA",
+   "home": "CHI"
+  },
+  {
+   "away": "MIA",
+   "home": "MEM"
+  },
+  {
+   "away": "NYK",
+   "home": "NOP"
+  },
+  {
+   "away": "SAC",
+   "home": "OKC"
+  },
+  {
+   "away": "MIL",
+   "home": "HOU"
+  },
+  {
+   "away": "LAL",
+   "home": "MIN"
   }
  ],
- "expected": 6.2,
- "actual": 8,
+ "expected": 36.2,
+ "actual": 32,
  "top10": [
   {
-   "name": "Victor Wembanyama",
-   "team": "SAS",
-   "opp": "CLE",
-   "prob": 0.9257,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "SAC",
+   "prob": 0.932,
    "rank": 1,
-   "pts": 39,
+   "pts": 27,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Deni Avdija",
-   "team": "POR",
-   "opp": "DEN",
-   "prob": 0.7459,
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "TOR",
+   "prob": 0.9303,
    "rank": 2,
+   "pts": 26,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Luka Doncic",
+   "team": "LAL",
+   "opp": "MIN",
+   "prob": 0.9009,
+   "rank": 3,
+   "pts": 42,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jalen Brunson",
+   "team": "NYK",
+   "opp": "NOP",
+   "prob": 0.844,
+   "rank": 4,
    "pts": 25,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Nikola Jokic",
-   "team": "DEN",
-   "opp": "POR",
-   "prob": 0.7098,
-   "rank": 3,
-   "pts": 30,
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "opp": "MEM",
+   "prob": 0.8293,
+   "rank": 5,
+   "pts": 12,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Scottie Barnes",
+   "team": "TOR",
+   "opp": "SAS",
+   "prob": 0.7771,
+   "rank": 6,
+   "pts": 15,
+   "hit": false,
+   "mood": "hot"
+  },
+  {
+   "name": "Devin Booker",
+   "team": "PHX",
+   "opp": "DET",
+   "prob": 0.7578,
+   "rank": 7,
+   "pts": 40,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Jamal Murray",
-   "team": "DEN",
-   "opp": "POR",
-   "prob": 0.622,
-   "rank": 4,
-   "pts": 20,
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "BKN",
+   "prob": 0.7576,
+   "rank": 8,
+   "pts": 35,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jayson Tatum",
+   "team": "BOS",
+   "opp": "WAS",
+   "prob": 0.7462,
+   "rank": 9,
+   "pts": 36,
    "hit": true,
    "mood": null
   },
   {
    "name": "Donovan Mitchell",
    "team": "CLE",
-   "opp": "SAS",
-   "prob": 0.557,
-   "rank": 5,
-   "pts": 23,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Ja Morant",
-   "team": "POR",
-   "opp": "DEN",
-   "prob": 0.5117,
-   "rank": 6,
-   "pts": 21,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Stephon Castle",
-   "team": "SAS",
-   "opp": "CLE",
-   "prob": 0.4076,
-   "rank": 7,
-   "pts": 23,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "James Harden",
-   "team": "CLE",
-   "opp": "SAS",
-   "prob": 0.3034,
-   "rank": 9,
-   "pts": 24,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Toumani Camara",
-   "team": "POR",
-   "opp": "DEN",
-   "prob": 0.1963,
+   "opp": "ORL",
+   "prob": 0.6836,
    "rank": 10,
-   "pts": 13,
-   "hit": false,
-   "mood": "hot"
-  },
-  {
-   "name": "Scoot Henderson",
-   "team": "POR",
-   "opp": "DEN",
-   "prob": 0.1617,
-   "rank": 11,
-   "pts": 11,
+   "pts": 18,
    "hit": false,
    "mood": null
   }
  ],
- "top10_hits": 8,
+ "top10_hits": 7,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Victor Wembanyama",
-     "team": "SAS",
-     "prob": 0.9257,
-     "pts": 39,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.932,
+     "pts": 27,
      "scored": true
     }
    ],
-   "prob": 0.9257,
+   "prob": 0.932,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Victor Wembanyama",
-     "team": "SAS",
-     "prob": 0.9257,
-     "pts": 39,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.932,
+     "pts": 27,
      "scored": true
     },
     {
-     "name": "Deni Avdija",
-     "team": "POR",
-     "prob": 0.7459,
-     "pts": 25,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9303,
+     "pts": 26,
      "scored": true
     }
    ],
-   "prob": 0.6905,
+   "prob": 0.867,
    "passed": true
   },
   "Trio": {
    "players": [
     {
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.932,
+     "pts": 27,
+     "scored": true
+    },
+    {
      "name": "Victor Wembanyama",
      "team": "SAS",
-     "prob": 0.9257,
-     "pts": 39,
+     "prob": 0.9303,
+     "pts": 26,
      "scored": true
     },
     {
-     "name": "Deni Avdija",
-     "team": "POR",
-     "prob": 0.7459,
-     "pts": 25,
-     "scored": true
-    },
-    {
-     "name": "Nikola Jokic",
-     "team": "DEN",
-     "prob": 0.7098,
-     "pts": 30,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9009,
+     "pts": 42,
      "scored": true
     }
    ],
-   "prob": 0.4901,
+   "prob": 0.7811,
    "passed": true
   }
  },
  "surprises": [
   {
-   "name": "James Harden",
-   "team": "CLE",
+   "name": "Trey Lyles",
+   "team": "MIN",
+   "opp": "LAL",
+   "prob": 0.0151,
+   "rank": 183,
+   "pts": 21,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jakob Poeltl",
+   "team": "TOR",
    "opp": "SAS",
-   "prob": 0.3034,
-   "rank": 9,
+   "prob": 0.0324,
+   "rank": 143,
    "pts": 24,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Stephon Castle",
-   "team": "SAS",
-   "opp": "CLE",
-   "prob": 0.4076,
-   "rank": 7,
-   "pts": 23,
+   "name": "Naji Marshall",
+   "team": "DAL",
+   "opp": "BKN",
+   "prob": 0.0375,
+   "rank": 135,
+   "pts": 24,
    "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Ja Morant",
-   "team": "POR",
-   "opp": "DEN",
-   "prob": 0.5117,
-   "rank": 6,
-   "pts": 21,
-   "hit": true,
-   "mood": null
+   "mood": "cold"
   }
  ],
  "hot": {
-  "n": 1,
-  "scored": 0,
-  "expected": 0.2
+  "n": 19,
+  "scored": 4,
+  "expected": 2.8
  },
  "cold": {
-  "n": 4,
-  "scored": 0,
-  "expected": 0.2
+  "n": 51,
+  "scored": 2,
+  "expected": 1.7
  },
  "history": [
-  {
-   "date": "2026-12-01",
-   "top10_hits": 7,
-   "solo": true
-  },
   {
    "date": "2026-12-02",
    "top10_hits": 7,
@@ -291,6 +330,11 @@
   {
    "date": "2026-12-15",
    "top10_hits": 8,
+   "solo": true
+  },
+  {
+   "date": "2026-12-16",
+   "top10_hits": 7,
    "solo": true
   }
  ]
