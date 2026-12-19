@@ -64,79 +64,79 @@
   }
  },
  "last_night": {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "top": [
    {
-    "name": "Cooper Flagg",
-    "prob": 0.8313,
-    "scored": false,
-    "pts": 19
+    "name": "Victor Wembanyama",
+    "prob": 0.929,
+    "scored": true,
+    "pts": 28
    },
    {
-    "name": "Nikola Jokic",
-    "prob": 0.7508,
+    "name": "Shai Gilgeous-Alexander",
+    "prob": 0.911,
     "scored": true,
-    "pts": 29
+    "pts": 20
    },
    {
-    "name": "Deni Avdija",
-    "prob": 0.7146,
+    "name": "Luka Doncic",
+    "prob": 0.9067,
     "scored": true,
-    "pts": 22
+    "pts": 42
    },
    {
-    "name": "Tyrese Maxey",
-    "prob": 0.7094,
+    "name": "Giannis Antetokounmpo",
+    "prob": 0.8667,
     "scored": true,
-    "pts": 31
+    "pts": 30
    },
    {
-    "name": "Jamal Murray",
-    "prob": 0.6382,
+    "name": "Jalen Brunson",
+    "prob": 0.8456,
     "scored": true,
-    "pts": 33
+    "pts": 28
    }
   ]
  },
- "nights": 19,
- "n": 2395,
- "top10_hits": 6.74,
+ "nights": 20,
+ "n": 2630,
+ "top10_hits": 6.85,
  "calibration": [
   {
    "bin": "5–20 %",
-   "pred": 0.104,
-   "obs": 0.113,
-   "n": 585
+   "pred": 0.105,
+   "obs": 0.116,
+   "n": 639
   },
   {
    "bin": "20–35 %",
    "pred": 0.273,
-   "obs": 0.429,
-   "n": 182
+   "obs": 0.421,
+   "n": 202
   },
   {
    "bin": "35–50 %",
-   "pred": 0.425,
-   "obs": 0.434,
-   "n": 113
+   "pred": 0.423,
+   "obs": 0.417,
+   "n": 127
   },
   {
    "bin": "50–65 %",
-   "pred": 0.567,
-   "obs": 0.615,
-   "n": 104
+   "pred": 0.568,
+   "obs": 0.613,
+   "n": 111
   },
   {
    "bin": "65–80 %",
-   "pred": 0.721,
-   "obs": 0.726,
-   "n": 62
+   "pred": 0.72,
+   "obs": 0.725,
+   "n": 69
   },
   {
    "bin": "80 %+",
    "pred": 0.875,
-   "obs": 0.884,
-   "n": 43
+   "obs": 0.898,
+   "n": 49
   }
  ]
 }
