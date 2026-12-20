@@ -1,273 +1,236 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "stage": "final",
  "games": [
   {
-   "away": "OKC",
+   "away": "POR",
    "home": "CHA"
   },
   {
-   "away": "NYK",
-   "home": "WAS"
-  },
-  {
-   "away": "GSW",
-   "home": "TOR"
-  },
-  {
-   "away": "UTA",
-   "home": "BOS"
-  },
-  {
    "away": "ORL",
-   "home": "BKN"
-  },
-  {
-   "away": "CLE",
-   "home": "DET"
-  },
-  {
-   "away": "LAC",
-   "home": "MIA"
-  },
-  {
-   "away": "HOU",
-   "home": "MEM"
-  },
-  {
-   "away": "PHX",
-   "home": "MIL"
-  },
-  {
-   "away": "LAL",
-   "home": "MIN"
-  },
-  {
-   "away": "SAC",
-   "home": "NOP"
+   "home": "ATL"
   },
   {
    "away": "CHI",
-   "home": "SAS"
+   "home": "DAL"
+  },
+  {
+   "away": "LAL",
+   "home": "DEN"
   }
  ],
- "expected": 33.3,
- "actual": 36,
+ "expected": 10.2,
+ "actual": 12,
  "top10": [
   {
-   "name": "Victor Wembanyama",
-   "team": "SAS",
-   "opp": "CHI",
-   "prob": 0.929,
-   "rank": 1,
-   "pts": 28,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Shai Gilgeous-Alexander",
-   "team": "OKC",
-   "opp": "CHA",
-   "prob": 0.911,
-   "rank": 2,
-   "pts": 20,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Luka Doncic",
+   "name": "Austin Reaves",
    "team": "LAL",
-   "opp": "MIN",
-   "prob": 0.9067,
-   "rank": 3,
-   "pts": 42,
+   "opp": "DEN",
+   "prob": 0.8638,
+   "rank": 1,
+   "pts": 27,
+   "hit": true,
+   "mood": "hot"
+  },
+  {
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "CHI",
+   "prob": 0.8058,
+   "rank": 2,
+   "pts": 48,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "opp": "LAC",
-   "prob": 0.8667,
+   "name": "Deni Avdija",
+   "team": "POR",
+   "opp": "CHA",
+   "prob": 0.6878,
+   "rank": 3,
+   "pts": 16,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "opp": "LAL",
+   "prob": 0.6816,
    "rank": 4,
+   "pts": 18,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "opp": "LAL",
+   "prob": 0.667,
+   "rank": 5,
+   "pts": 29,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Nickeil Alexander-Walker",
+   "team": "ATL",
+   "opp": "ORL",
+   "prob": 0.5364,
+   "rank": 6,
+   "pts": 24,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Ja Morant",
+   "team": "POR",
+   "opp": "CHA",
+   "prob": 0.5048,
+   "rank": 7,
+   "pts": 31,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Brandon Miller",
+   "team": "CHA",
+   "opp": "POR",
+   "prob": 0.4523,
+   "rank": 8,
+   "pts": 18,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Coby White",
+   "team": "CHA",
+   "opp": "POR",
+   "prob": 0.4307,
+   "rank": 9,
    "pts": 30,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Jalen Brunson",
-   "team": "NYK",
-   "opp": "WAS",
-   "prob": 0.8456,
-   "rank": 5,
-   "pts": 28,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Jayson Tatum",
-   "team": "BOS",
-   "opp": "UTA",
-   "prob": 0.8141,
-   "rank": 6,
-   "pts": 35,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Darius Acuff Jr.",
-   "team": "SAC",
-   "opp": "NOP",
-   "prob": 0.7967,
-   "rank": 7,
-   "pts": 20,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Devin Booker",
-   "team": "PHX",
-   "opp": "MIL",
-   "prob": 0.7814,
-   "rank": 8,
-   "pts": 34,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Zion Williamson",
-   "team": "NOP",
-   "opp": "SAC",
-   "prob": 0.7452,
-   "rank": 9,
-   "pts": 20,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Stephen Curry",
-   "team": "GSW",
-   "opp": "TOR",
-   "prob": 0.6985,
+   "name": "Norman Powell",
+   "team": "CHI",
+   "opp": "DAL",
+   "prob": 0.4207,
    "rank": 10,
-   "pts": 19,
+   "pts": 16,
    "hit": false,
    "mood": null
   }
  ],
- "top10_hits": 9,
+ "top10_hits": 6,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Victor Wembanyama",
-     "team": "SAS",
-     "prob": 0.929,
-     "pts": 28,
+     "name": "Austin Reaves",
+     "team": "LAL",
+     "prob": 0.8638,
+     "pts": 27,
      "scored": true
     }
    ],
-   "prob": 0.929,
+   "prob": 0.8638,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Victor Wembanyama",
-     "team": "SAS",
-     "prob": 0.929,
-     "pts": 28,
+     "name": "Austin Reaves",
+     "team": "LAL",
+     "prob": 0.8638,
+     "pts": 27,
      "scored": true
     },
     {
-     "name": "Shai Gilgeous-Alexander",
-     "team": "OKC",
-     "prob": 0.911,
-     "pts": 20,
+     "name": "Cooper Flagg",
+     "team": "DAL",
+     "prob": 0.8058,
+     "pts": 48,
      "scored": true
     }
    ],
-   "prob": 0.8463,
+   "prob": 0.6961,
    "passed": true
   },
   "Trio": {
    "players": [
     {
-     "name": "Victor Wembanyama",
-     "team": "SAS",
-     "prob": 0.929,
-     "pts": 28,
-     "scored": true
-    },
-    {
-     "name": "Shai Gilgeous-Alexander",
-     "team": "OKC",
-     "prob": 0.911,
-     "pts": 20,
-     "scored": true
-    },
-    {
-     "name": "Luka Doncic",
+     "name": "Austin Reaves",
      "team": "LAL",
-     "prob": 0.9067,
-     "pts": 42,
+     "prob": 0.8638,
+     "pts": 27,
      "scored": true
+    },
+    {
+     "name": "Cooper Flagg",
+     "team": "DAL",
+     "prob": 0.8058,
+     "pts": 48,
+     "scored": true
+    },
+    {
+     "name": "Deni Avdija",
+     "team": "POR",
+     "prob": 0.6878,
+     "pts": 16,
+     "scored": false
     }
    ],
-   "prob": 0.7674,
-   "passed": true
+   "prob": 0.4787,
+   "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Marcus Smart",
-   "team": "HOU",
-   "opp": "MEM",
-   "prob": 0.0152,
-   "rank": 162,
-   "pts": 22,
+   "name": "Tre Jones",
+   "team": "CHI",
+   "opp": "DAL",
+   "prob": 0.0527,
+   "rank": 36,
+   "pts": 23,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Precious Achiuwa",
-   "team": "SAC",
-   "opp": "NOP",
-   "prob": 0.0411,
-   "rank": 121,
+   "name": "Toumani Camara",
+   "team": "POR",
+   "opp": "CHA",
+   "prob": 0.1472,
+   "rank": 19,
+   "pts": 23,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jalen Suggs",
+   "team": "ORL",
+   "opp": "ATL",
+   "prob": 0.1967,
+   "rank": 14,
    "pts": 21,
    "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Keaton Wagler",
-   "team": "LAC",
-   "opp": "MIA",
-   "prob": 0.0666,
-   "rank": 101,
-   "pts": 20,
-   "hit": true,
-   "mood": null
+   "mood": "hot"
   }
  ],
  "hot": {
-  "n": 18,
-  "scored": 2,
-  "expected": 2.4
+  "n": 10,
+  "scored": 3,
+  "expected": 1.7
  },
  "cold": {
-  "n": 31,
+  "n": 6,
   "scored": 1,
-  "expected": 1.6
+  "expected": 0.4
  },
  "history": [
-  {
-   "date": "2026-12-04",
-   "top10_hits": 7,
-   "solo": true
-  },
   {
    "date": "2026-12-05",
    "top10_hits": 5,
@@ -331,6 +294,11 @@
   {
    "date": "2026-12-18",
    "top10_hits": 9,
+   "solo": true
+  },
+  {
+   "date": "2026-12-19",
+   "top10_hits": 6,
    "solo": true
   }
  ]
