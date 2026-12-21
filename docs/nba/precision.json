@@ -1,65 +1,65 @@
 {
  "source": "live",
  "backtest": {
-  "n": 28793,
-  "nights": 218,
-  "logloss": 0.2708,
-  "logloss_naive": 0.3024,
-  "top10_naive": 6.5,
-  "gain_vs_naive": 4.4,
+  "n": 28965,
+  "nights": 214,
+  "logloss": 0.2695,
+  "logloss_naive": 0.3009,
+  "top10_naive": 6.56,
+  "gain_vs_naive": 4.0,
   "auc": 0.896,
-  "brier": 0.0834,
-  "top10_hits": 6.79,
+  "brier": 0.083,
+  "top10_hits": 6.82,
   "calibration": [
    {
     "bin": "5–20 %",
     "pred": 0.108,
     "obs": 0.109,
-    "n": 6807
+    "n": 6737
    },
    {
     "bin": "20–35 %",
     "pred": 0.268,
-    "obs": 0.258,
-    "n": 2664
+    "obs": 0.262,
+    "n": 2708
    },
    {
     "bin": "35–50 %",
-    "pred": 0.423,
-    "obs": 0.413,
-    "n": 1825
+    "pred": 0.422,
+    "obs": 0.414,
+    "n": 1821
    },
    {
     "bin": "50–65 %",
     "pred": 0.571,
-    "obs": 0.562,
-    "n": 1348
+    "obs": 0.561,
+    "n": 1341
    },
    {
     "bin": "65–80 %",
-    "pred": 0.72,
-    "obs": 0.719,
-    "n": 1047
+    "pred": 0.723,
+    "obs": 0.717,
+    "n": 1032
    },
    {
     "bin": "80 %+",
-    "pred": 0.859,
-    "obs": 0.902,
-    "n": 594
+    "pred": 0.86,
+    "obs": 0.903,
+    "n": 609
    }
   ],
   "period": [
-   "2025-12-06",
-   "2026-12-13"
+   "2025-12-17",
+   "2026-12-20"
   ],
   "variant": {
    "num_leaves": 15,
    "min_child_samples": 500
   },
   "duel": {
-   "n": 1787,
-   "challenger": 0.2681,
-   "champion": 0.2751,
+   "n": 2893,
+   "challenger": 0.2665,
+   "champion": 0.2738,
    "winner": "challenger"
   }
  },
