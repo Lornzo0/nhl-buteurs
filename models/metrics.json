@@ -49,9 +49,9 @@
   "min_child_samples": 500
  },
  "duel": {
-  "n": 5032,
-  "challenger": 0.4007,
-  "champion": 0.4005,
+  "n": 6558,
+  "challenger": 0.3984,
+  "champion": 0.3983,
   "winner": "champion"
  }
 }
