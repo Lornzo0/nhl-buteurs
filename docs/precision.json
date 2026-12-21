@@ -58,62 +58,62 @@
   }
  },
  "last_night": {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "top": [
    {
     "name": "Leon Draisaitl",
-    "prob": 0.4356,
-    "scored": false
-   },
-   {
-    "name": "Macklin Celebrini",
-    "prob": 0.4034,
-    "scored": false
+    "prob": 0.4278,
+    "scored": true
    },
    {
     "name": "Kyle Connor",
-    "prob": 0.3943,
-    "scored": true
+    "prob": 0.4028,
+    "scored": false
+   },
+   {
+    "name": "Tage Thompson",
+    "prob": 0.3907,
+    "scored": false
    },
    {
     "name": "Jack Hughes",
-    "prob": 0.394,
-    "scored": true
+    "prob": 0.3752,
+    "scored": false
    },
    {
-    "name": "Connor McDavid",
-    "prob": 0.3834,
-    "scored": true
+    "name": "Cutter Gauthier",
+    "prob": 0.3751,
+    "scored": false
    }
   ]
  },
- "nights": 25,
- "n": 6979,
- "top10_hits": 4.04,
+ "nights": 26,
+ "n": 7302,
+ "top10_hits": 3.96,
  "calibration": [
   {
    "bin": "5–15 %",
    "pred": 0.097,
-   "obs": 0.087,
-   "n": 3061
+   "obs": 0.088,
+   "n": 3199
   },
   {
    "bin": "15–25 %",
    "pred": 0.197,
-   "obs": 0.189,
-   "n": 1983
+   "obs": 0.188,
+   "n": 2077
   },
   {
    "bin": "25–35 %",
    "pred": 0.287,
-   "obs": 0.287,
-   "n": 937
+   "obs": 0.286,
+   "n": 980
   },
   {
    "bin": "35–45 %",
    "pred": 0.383,
-   "obs": 0.396,
-   "n": 207
+   "obs": 0.388,
+   "n": 219
   }
  ]
 }
