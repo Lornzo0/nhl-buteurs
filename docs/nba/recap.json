@@ -1,151 +1,123 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-21",
- "stage": "update",
+ "date": "2026-12-22",
+ "stage": "final",
  "games": [
   {
-   "away": "PHI",
-   "home": "CHA"
+   "away": "TOR",
+   "home": "WAS"
   },
   {
-   "away": "NYK",
-   "home": "CLE"
+   "away": "DET",
+   "home": "OKC"
   },
   {
-   "away": "SAC",
-   "home": "ORL"
-  },
-  {
-   "away": "POR",
-   "home": "BKN"
-  },
-  {
-   "away": "CHI",
-   "home": "MIA"
-  },
-  {
-   "away": "PHX",
-   "home": "MIN"
-  },
-  {
-   "away": "MEM",
-   "home": "NOP"
-  },
-  {
-   "away": "MIL",
-   "home": "SAS"
-  },
-  {
-   "away": "IND",
-   "home": "LAL"
-  },
-  {
-   "away": "DEN",
-   "home": "LAC"
+   "away": "DAL",
+   "home": "GSW"
   }
  ],
- "expected": 28.2,
- "actual": 22,
+ "expected": 7.3,
+ "actual": 11,
  "top10": [
   {
-   "name": "Luka Doncic",
-   "team": "LAL",
-   "opp": "IND",
-   "prob": 0.9365,
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "DET",
+   "prob": 0.9388,
    "rank": 1,
-   "pts": 39,
+   "pts": 31,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Giannis Antetokounmpo",
-   "team": "MIA",
-   "opp": "CHI",
-   "prob": 0.8494,
+   "name": "Cooper Flagg",
+   "team": "DAL",
+   "opp": "GSW",
+   "prob": 0.8482,
    "rank": 2,
-   "pts": 24,
+   "pts": 29,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Devin Booker",
-   "team": "PHX",
-   "opp": "MIN",
-   "prob": 0.7558,
+   "name": "Anthony Davis",
+   "team": "WAS",
+   "opp": "TOR",
+   "prob": 0.6077,
    "rank": 3,
-   "pts": 40,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Karl-Anthony Towns",
-   "team": "NYK",
-   "opp": "CLE",
-   "prob": 0.7501,
-   "rank": 4,
-   "pts": 22,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Julius Randle",
-   "team": "BKN",
-   "opp": "POR",
-   "prob": 0.7336,
-   "rank": 5,
-   "pts": 10,
+   "pts": 15,
    "hit": false,
    "mood": null
   },
   {
-   "name": "Nikola Jokic",
-   "team": "DEN",
-   "opp": "LAC",
-   "prob": 0.7307,
-   "rank": 6,
+   "name": "RJ Barrett",
+   "team": "TOR",
+   "opp": "WAS",
+   "prob": 0.5422,
+   "rank": 4,
+   "pts": 9,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Yaxel Lendeborg",
+   "team": "GSW",
+   "opp": "DAL",
+   "prob": 0.5045,
+   "rank": 5,
    "pts": 13,
    "hit": false,
    "mood": null
   },
   {
-   "name": "Darius Acuff Jr.",
-   "team": "SAC",
-   "opp": "ORL",
-   "prob": 0.722,
-   "rank": 7,
-   "pts": 17,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Austin Reaves",
-   "team": "LAL",
-   "opp": "IND",
-   "prob": 0.6873,
-   "rank": 8,
-   "pts": 16,
-   "hit": false,
-   "mood": "hot"
-  },
-  {
-   "name": "Donovan Mitchell",
-   "team": "CLE",
-   "opp": "NYK",
-   "prob": 0.6864,
-   "rank": 9,
-   "pts": 18,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Stephon Castle",
-   "team": "SAS",
-   "opp": "MIL",
-   "prob": 0.6816,
-   "rank": 10,
-   "pts": 25,
+   "name": "Brandin Podziemski",
+   "team": "GSW",
+   "opp": "DAL",
+   "prob": 0.3761,
+   "rank": 6,
+   "pts": 29,
    "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Immanuel Quickley",
+   "team": "TOR",
+   "opp": "WAS",
+   "prob": 0.3356,
+   "rank": 7,
+   "pts": 40,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "AJ Dybantsa",
+   "team": "WAS",
+   "opp": "TOR",
+   "prob": 0.3215,
+   "rank": 8,
+   "pts": 23,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Trae Young",
+   "team": "WAS",
+   "opp": "TOR",
+   "prob": 0.3045,
+   "rank": 9,
+   "pts": 12,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Jared McCain",
+   "team": "OKC",
+   "opp": "DET",
+   "prob": 0.2382,
+   "rank": 10,
+   "pts": 15,
+   "hit": false,
    "mood": null
   }
  ],
@@ -154,112 +126,107 @@
   "Solo": {
    "players": [
     {
-     "name": "Luka Doncic",
-     "team": "LAL",
-     "prob": 0.9365,
-     "pts": 39,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9388,
+     "pts": 31,
      "scored": true
     }
    ],
-   "prob": 0.9365,
+   "prob": 0.9388,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Luka Doncic",
-     "team": "LAL",
-     "prob": 0.9365,
-     "pts": 39,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9388,
+     "pts": 31,
      "scored": true
     },
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8494,
-     "pts": 24,
+     "name": "Cooper Flagg",
+     "team": "DAL",
+     "prob": 0.8482,
+     "pts": 29,
      "scored": true
     }
    ],
-   "prob": 0.7955,
+   "prob": 0.7963,
    "passed": true
   },
   "Trio": {
    "players": [
     {
-     "name": "Luka Doncic",
-     "team": "LAL",
-     "prob": 0.9365,
-     "pts": 39,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9388,
+     "pts": 31,
      "scored": true
     },
     {
-     "name": "Giannis Antetokounmpo",
-     "team": "MIA",
-     "prob": 0.8494,
-     "pts": 24,
+     "name": "Cooper Flagg",
+     "team": "DAL",
+     "prob": 0.8482,
+     "pts": 29,
      "scored": true
     },
     {
-     "name": "Devin Booker",
-     "team": "PHX",
-     "prob": 0.7558,
-     "pts": 40,
-     "scored": true
+     "name": "Anthony Davis",
+     "team": "WAS",
+     "prob": 0.6077,
+     "pts": 15,
+     "scored": false
     }
    ],
-   "prob": 0.6012,
-   "passed": true
+   "prob": 0.4839,
+   "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Sam Merrill",
-   "team": "CLE",
-   "opp": "NYK",
-   "prob": 0.0132,
-   "rank": 132,
-   "pts": 26,
+   "name": "Max Christie",
+   "team": "DAL",
+   "opp": "GSW",
+   "prob": 0.0088,
+   "rank": 47,
+   "pts": 22,
    "hit": true,
-   "mood": null
+   "mood": "cold"
   },
   {
-   "name": "Pelle Larsson",
-   "team": "MIA",
-   "opp": "CHI",
-   "prob": 0.046,
-   "rank": 92,
+   "name": "Zaccharie Risacher",
+   "team": "DAL",
+   "opp": "GSW",
+   "prob": 0.0684,
+   "rank": 25,
    "pts": 20,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Aaron Nesmith",
-   "team": "IND",
-   "opp": "LAL",
-   "prob": 0.0851,
-   "rank": 77,
-   "pts": 23,
+   "name": "Collin Murray-Boyles",
+   "team": "TOR",
+   "opp": "WAS",
+   "prob": 0.0798,
+   "rank": 21,
+   "pts": 22,
    "hit": true,
    "mood": null
   }
  ],
  "hot": {
-  "n": 17,
-  "scored": 1,
-  "expected": 3.2
+  "n": 5,
+  "scored": 0,
+  "expected": 0.1
  },
  "cold": {
-  "n": 28,
-  "scored": 0,
-  "expected": 1.5
+  "n": 7,
+  "scored": 1,
+  "expected": 0.1
  },
  "history": [
-  {
-   "date": "2026-12-07",
-   "top10_hits": 7,
-   "solo": true
-  },
   {
    "date": "2026-12-08",
    "top10_hits": 5,
@@ -322,6 +289,11 @@
   },
   {
    "date": "2026-12-21",
+   "top10_hits": 5,
+   "solo": true
+  },
+  {
+   "date": "2026-12-22",
    "top10_hits": 5,
    "solo": true
   }
