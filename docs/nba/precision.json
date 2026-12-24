@@ -64,79 +64,79 @@
   }
  },
  "last_night": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "top": [
    {
     "name": "Shai Gilgeous-Alexander",
-    "prob": 0.9388,
+    "prob": 0.9394,
     "scored": true,
-    "pts": 31
+    "pts": 20
+   },
+   {
+    "name": "Luka Doncic",
+    "prob": 0.9365,
+    "scored": true,
+    "pts": 24
+   },
+   {
+    "name": "Victor Wembanyama",
+    "prob": 0.9339,
+    "scored": true,
+    "pts": 25
+   },
+   {
+    "name": "Devin Booker",
+    "prob": 0.8631,
+    "scored": true,
+    "pts": 26
    },
    {
     "name": "Cooper Flagg",
-    "prob": 0.8482,
+    "prob": 0.855,
     "scored": true,
-    "pts": 29
-   },
-   {
-    "name": "Anthony Davis",
-    "prob": 0.6077,
-    "scored": false,
-    "pts": 15
-   },
-   {
-    "name": "RJ Barrett",
-    "prob": 0.5422,
-    "scored": false,
-    "pts": 9
-   },
-   {
-    "name": "Yaxel Lendeborg",
-    "prob": 0.5045,
-    "scored": false,
-    "pts": 13
+    "pts": 39
    }
   ]
  },
- "nights": 24,
- "n": 3169,
- "top10_hits": 6.71,
+ "nights": 25,
+ "n": 3491,
+ "top10_hits": 6.8,
  "calibration": [
   {
    "bin": "5–20 %",
    "pred": 0.105,
-   "obs": 0.125,
-   "n": 776
+   "obs": 0.124,
+   "n": 846
   },
   {
    "bin": "20–35 %",
-   "pred": 0.273,
-   "obs": 0.418,
-   "n": 239
+   "pred": 0.274,
+   "obs": 0.419,
+   "n": 260
   },
   {
    "bin": "35–50 %",
-   "pred": 0.424,
-   "obs": 0.44,
-   "n": 150
+   "pred": 0.422,
+   "obs": 0.438,
+   "n": 169
   },
   {
    "bin": "50–65 %",
-   "pred": 0.566,
-   "obs": 0.569,
-   "n": 137
+   "pred": 0.564,
+   "obs": 0.553,
+   "n": 150
   },
   {
    "bin": "65–80 %",
    "pred": 0.718,
-   "obs": 0.694,
-   "n": 85
+   "obs": 0.691,
+   "n": 94
   },
   {
    "bin": "80 %+",
-   "pred": 0.876,
-   "obs": 0.914,
-   "n": 58
+   "pred": 0.878,
+   "obs": 0.923,
+   "n": 65
   }
  ]
 }
