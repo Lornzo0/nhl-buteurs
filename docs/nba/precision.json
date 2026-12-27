@@ -64,79 +64,79 @@
   }
  },
  "last_night": {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "top": [
    {
-    "name": "Victor Wembanyama",
-    "prob": 0.9333,
+    "name": "Cooper Flagg",
+    "prob": 0.8851,
     "scored": true,
     "pts": 41
    },
    {
-    "name": "Shai Gilgeous-Alexander",
-    "prob": 0.9268,
+    "name": "Devin Booker",
+    "prob": 0.837,
     "scored": true,
-    "pts": 38
+    "pts": 31
    },
    {
-    "name": "Jayson Tatum",
-    "prob": 0.8513,
-    "scored": true,
-    "pts": 30
+    "name": "Deni Avdija",
+    "prob": 0.6642,
+    "scored": false,
+    "pts": 9
    },
    {
-    "name": "Jalen Brunson",
-    "prob": 0.8103,
+    "name": "Zion Williamson",
+    "prob": 0.6453,
     "scored": true,
-    "pts": 32
+    "pts": 29
    },
    {
-    "name": "Austin Reaves",
-    "prob": 0.8003,
-    "scored": true,
-    "pts": 25
+    "name": "Anthony Davis",
+    "prob": 0.6406,
+    "scored": false,
+    "pts": null
    }
   ]
  },
- "nights": 26,
- "n": 3596,
- "top10_hits": 6.92,
+ "nights": 27,
+ "n": 3759,
+ "top10_hits": 6.93,
  "calibration": [
   {
    "bin": "5–20 %",
    "pred": 0.105,
-   "obs": 0.124,
-   "n": 863
+   "obs": 0.122,
+   "n": 903
   },
   {
    "bin": "20–35 %",
    "pred": 0.274,
-   "obs": 0.42,
-   "n": 264
+   "obs": 0.411,
+   "n": 275
   },
   {
    "bin": "35–50 %",
-   "pred": 0.42,
-   "obs": 0.424,
-   "n": 177
+   "pred": 0.419,
+   "obs": 0.428,
+   "n": 187
   },
   {
    "bin": "50–65 %",
    "pred": 0.564,
-   "obs": 0.553,
-   "n": 152
+   "obs": 0.56,
+   "n": 159
   },
   {
    "bin": "65–80 %",
-   "pred": 0.719,
-   "obs": 0.707,
-   "n": 99
+   "pred": 0.718,
+   "obs": 0.7,
+   "n": 100
   },
   {
    "bin": "80 %+",
-   "pred": 0.877,
-   "obs": 0.929,
-   "n": 70
+   "pred": 0.876,
+   "obs": 0.931,
+   "n": 72
   }
  ]
 }
