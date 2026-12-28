@@ -3,30 +3,25 @@
   {
    "param": "Rôle offensif",
    "group": "player",
-   "share": 47.6
+   "share": 51.3
   },
   {
    "param": "Niveau habituel",
    "group": "player",
-   "share": 42.0
+   "share": 38.1
   },
   {
    "param": "Confiance & séries",
    "group": "player",
-   "share": 1.2
-  },
-  {
-   "param": "Lancers francs provoqués",
-   "group": "player",
-   "share": 1.1
-  },
-  {
-   "param": "Forme récente",
-   "group": "player",
-   "share": 1.1
+   "share": 1.3
   },
   {
    "param": "Volume de tirs",
+   "group": "player",
+   "share": 1.1
+  },
+  {
+   "param": "Lancers francs provoqués",
    "group": "player",
    "share": 1.0
   },
@@ -36,12 +31,17 @@
    "share": 1.0
   },
   {
-   "param": "Régularité à 20+",
+   "param": "Forme récente",
    "group": "player",
-   "share": 0.6
+   "share": 0.7
   },
   {
    "param": "Rythme de l'adversaire",
+   "group": "opp",
+   "share": 0.7
+  },
+  {
+   "param": "Défense adverse",
    "group": "opp",
    "share": 0.6
   },
@@ -51,8 +51,13 @@
    "share": 0.6
   },
   {
-   "param": "Défense adverse",
-   "group": "opp",
+   "param": "Adresse",
+   "group": "player",
+   "share": 0.5
+  },
+  {
+   "param": "Régularité à 20+",
+   "group": "player",
    "share": 0.5
   },
   {
@@ -64,11 +69,6 @@
    "param": "Historique face-à-face",
    "group": "ctx",
    "share": 0.5
-  },
-  {
-   "param": "Adresse",
-   "group": "player",
-   "share": 0.4
   },
   {
    "param": "Expérience",
@@ -112,65 +112,65 @@
   }
  ],
  "backtest": {
-  "n": 28965,
+  "n": 29243,
   "nights": 214,
-  "logloss": 0.2695,
-  "logloss_naive": 0.3009,
+  "logloss": 0.2685,
+  "logloss_naive": 0.3,
   "top10_naive": 6.56,
-  "gain_vs_naive": 4.0,
+  "gain_vs_naive": 3.9,
   "auc": 0.896,
-  "brier": 0.083,
-  "top10_hits": 6.82,
+  "brier": 0.0826,
+  "top10_hits": 6.81,
   "calibration": [
    {
     "bin": "5–20 %",
-    "pred": 0.108,
+    "pred": 0.109,
     "obs": 0.109,
-    "n": 6737
+    "n": 6956
    },
    {
     "bin": "20–35 %",
-    "pred": 0.268,
-    "obs": 0.262,
-    "n": 2708
+    "pred": 0.267,
+    "obs": 0.263,
+    "n": 2720
    },
    {
     "bin": "35–50 %",
-    "pred": 0.422,
+    "pred": 0.423,
     "obs": 0.414,
-    "n": 1821
+    "n": 1748
    },
    {
     "bin": "50–65 %",
     "pred": 0.571,
-    "obs": 0.561,
-    "n": 1341
+    "obs": 0.562,
+    "n": 1340
    },
    {
     "bin": "65–80 %",
     "pred": 0.723,
-    "obs": 0.717,
-    "n": 1032
+    "obs": 0.713,
+    "n": 1046
    },
    {
     "bin": "80 %+",
-    "pred": 0.86,
-    "obs": 0.903,
-    "n": 609
+    "pred": 0.861,
+    "obs": 0.911,
+    "n": 596
    }
   ],
   "period": [
-   "2025-12-17",
-   "2026-12-20"
+   "2025-12-23",
+   "2026-12-27"
   ],
   "variant": {
    "num_leaves": 15,
    "min_child_samples": 500
   },
   "duel": {
-   "n": 2893,
-   "challenger": 0.2665,
-   "champion": 0.2738,
+   "n": 3691,
+   "challenger": 0.272,
+   "champion": 0.2776,
    "winner": "challenger"
   }
  },
