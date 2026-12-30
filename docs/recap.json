@@ -1,232 +1,243 @@
 {
- "date": "2026-12-28",
+ "date": "2026-12-29",
  "stage": "final",
  "games": [
   {
-   "away": "VGK",
-   "home": "MIN"
+   "away": "CBJ",
+   "home": "MTL"
   },
   {
-   "away": "DET",
-   "home": "BUF"
+   "away": "DAL",
+   "home": "OTT"
   },
   {
    "away": "NSH",
-   "home": "FLA"
+   "home": "TBL"
   },
   {
-   "away": "EDM",
-   "home": "WSH"
+   "away": "DET",
+   "home": "NYR"
   },
   {
-   "away": "TBL",
-   "home": "CAR"
+   "away": "CAR",
+   "home": "PIT"
+  },
+  {
+   "away": "VGK",
+   "home": "CHI"
   },
   {
    "away": "SJS",
-   "home": "WPG"
+   "home": "CGY"
   },
   {
-   "away": "LAK",
-   "home": "VAN"
+   "away": "STL",
+   "home": "COL"
+  },
+  {
+   "away": "NJD",
+   "home": "UTA"
+  },
+  {
+   "away": "PHI",
+   "home": "SEA"
+  },
+  {
+   "away": "TOR",
+   "home": "ANA"
   }
  ],
- "expected": 39.2,
- "actual": 39,
+ "expected": 60.2,
+ "actual": 71,
  "top10": [
   {
-   "name": "Leon Draisaitl",
-   "team": "EDM",
-   "opp": "WSH",
-   "prob": 0.447,
+   "name": "Macklin Celebrini",
+   "team": "SJS",
+   "opp": "CGY",
+   "prob": 0.4401,
    "rank": 1,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Macklin Celebrini",
-   "team": "SJS",
-   "opp": "WPG",
-   "prob": 0.4308,
+   "name": "Cutter Gauthier",
+   "team": "ANA",
+   "opp": "TOR",
+   "prob": 0.4318,
    "rank": 2,
-   "goals": 1,
-   "mood": null
+   "goals": 0,
+   "mood": "hot"
   },
   {
-   "name": "Matt Boldy",
-   "team": "MIN",
-   "opp": "VGK",
-   "prob": 0.4056,
+   "name": "Nathan MacKinnon",
+   "team": "COL",
+   "opp": "STL",
+   "prob": 0.3967,
    "rank": 3,
    "goals": 1,
-   "mood": null
+   "mood": "cold"
   },
   {
-   "name": "Adrian Kempe",
-   "team": "LAK",
-   "opp": "VAN",
-   "prob": 0.4021,
+   "name": "Sebastian Aho",
+   "team": "CAR",
+   "opp": "PIT",
+   "prob": 0.3936,
    "rank": 4,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Kyle Connor",
-   "team": "WPG",
-   "opp": "SJS",
-   "prob": 0.3984,
+   "name": "Jack Hughes",
+   "team": "NJD",
+   "opp": "UTA",
+   "prob": 0.3917,
    "rank": 5,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Tage Thompson",
-   "team": "BUF",
-   "opp": "DET",
-   "prob": 0.3961,
+   "name": "Nikita Kucherov",
+   "team": "TBL",
+   "opp": "NSH",
+   "prob": 0.3751,
    "rank": 6,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Connor McDavid",
-   "team": "EDM",
-   "opp": "WSH",
-   "prob": 0.3813,
-   "rank": 7,
-   "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Kirill Kaprizov",
-   "team": "MIN",
-   "opp": "VGK",
-   "prob": 0.3812,
-   "rank": 8,
    "goals": 0,
    "mood": null
   },
   {
    "name": "Filip Forsberg",
    "team": "NSH",
-   "opp": "FLA",
-   "prob": 0.3795,
-   "rank": 9,
+   "opp": "TBL",
+   "prob": 0.3732,
+   "rank": 7,
+   "goals": 1,
+   "mood": "hot"
+  },
+  {
+   "name": "Beckett Sennecke",
+   "team": "ANA",
+   "opp": "TOR",
+   "prob": 0.3686,
+   "rank": 8,
    "goals": 0,
    "mood": "hot"
   },
   {
-   "name": "Nikita Kucherov",
-   "team": "TBL",
-   "opp": "CAR",
-   "prob": 0.3603,
-   "rank": 10,
-   "goals": 0,
+   "name": "Wyatt Johnston",
+   "team": "DAL",
+   "opp": "OTT",
+   "prob": 0.3608,
+   "rank": 9,
+   "goals": 2,
    "mood": null
+  },
+  {
+   "name": "Andrei Svechnikov",
+   "team": "CAR",
+   "opp": "PIT",
+   "prob": 0.35,
+   "rank": 10,
+   "goals": 1,
+   "mood": "hot"
   }
  ],
- "top10_hits": 5,
+ "top10_hits": 4,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Leon Draisaitl",
-     "team": "EDM",
-     "prob": 0.447,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4401,
      "scored": false
     }
    ],
-   "prob": 0.447,
+   "prob": 0.4401,
    "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Leon Draisaitl",
-     "team": "EDM",
-     "prob": 0.447,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4401,
      "scored": false
     },
     {
-     "name": "Macklin Celebrini",
-     "team": "SJS",
-     "prob": 0.4308,
-     "scored": true
+     "name": "Cutter Gauthier",
+     "team": "ANA",
+     "prob": 0.4318,
+     "scored": false
     }
    ],
-   "prob": 0.1926,
+   "prob": 0.19,
    "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Leon Draisaitl",
-     "team": "EDM",
-     "prob": 0.447,
+     "name": "Macklin Celebrini",
+     "team": "SJS",
+     "prob": 0.4401,
      "scored": false
     },
     {
-     "name": "Macklin Celebrini",
-     "team": "SJS",
-     "prob": 0.4308,
-     "scored": true
+     "name": "Cutter Gauthier",
+     "team": "ANA",
+     "prob": 0.4318,
+     "scored": false
     },
     {
-     "name": "Matt Boldy",
-     "team": "MIN",
-     "prob": 0.4056,
+     "name": "Nathan MacKinnon",
+     "team": "COL",
+     "prob": 0.3967,
      "scored": true
     }
    ],
-   "prob": 0.0781,
+   "prob": 0.0754,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Niko Mikkola",
-   "team": "FLA",
-   "opp": "NSH",
-   "prob": 0.0573,
-   "rank": 218,
+   "name": "Alexandre Carrier",
+   "team": "MTL",
+   "opp": "CBJ",
+   "prob": 0.0418,
+   "rank": 386,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Jalen Chatfield",
-   "team": "CAR",
+   "name": "Ben Chiarot",
+   "team": "DET",
+   "opp": "NYR",
+   "prob": 0.046,
+   "rank": 364,
+   "goals": 1,
+   "mood": null
+  },
+  {
+   "name": "Jayden Struble",
+   "team": "NSH",
    "opp": "TBL",
-   "prob": 0.0619,
-   "rank": 208,
+   "prob": 0.0481,
+   "rank": 356,
    "goals": 1,
-   "mood": null
-  },
-  {
-   "name": "Drew Doughty",
-   "team": "LAK",
-   "opp": "VAN",
-   "prob": 0.0653,
-   "rank": 201,
-   "goals": 1,
-   "mood": "cold"
+   "mood": "hot"
   }
  ],
  "hot": {
-  "n": 20,
-  "scored": 2,
-  "expected": 3.8
+  "n": 30,
+  "scored": 7,
+  "expected": 6.1
  },
  "cold": {
-  "n": 18,
+  "n": 22,
   "scored": 3,
-  "expected": 2.3
+  "expected": 3.2
  },
  "history": [
-  {
-   "date": "2026-12-12",
-   "top10_hits": 5,
-   "solo": false
-  },
   {
    "date": "2026-12-13",
    "top10_hits": 6,
@@ -290,6 +301,11 @@
   {
    "date": "2026-12-28",
    "top10_hits": 5,
+   "solo": false
+  },
+  {
+   "date": "2026-12-29",
+   "top10_hits": 4,
    "solo": false
   }
  ]
