@@ -1,249 +1,256 @@
 {
  "sport": "nba",
  "threshold": 20,
- "date": "2026-12-30",
- "stage": "update",
+ "date": "2026-12-31",
+ "stage": "final",
  "games": [
   {
-   "away": "NOP",
-   "home": "DET"
+   "away": "SAS",
+   "home": "CHA"
   },
   {
-   "away": "WAS",
-   "home": "TOR"
+   "away": "MIL",
+   "home": "ATL"
   },
   {
-   "away": "BOS",
-   "home": "CHI"
+   "away": "LAC",
+   "home": "CLE"
   },
   {
-   "away": "PHI",
-   "home": "PHX"
+   "away": "ORL",
+   "home": "IND"
+  },
+  {
+   "away": "DEN",
+   "home": "MIN"
+  },
+  {
+   "away": "BKN",
+   "home": "SAC"
+  },
+  {
+   "away": "LAL",
+   "home": "NOP"
+  },
+  {
+   "away": "MIA",
+   "home": "OKC"
   },
   {
    "away": "NYK",
-   "home": "UTA"
-  },
-  {
-   "away": "HOU",
-   "home": "GSW"
+   "home": "PHX"
   }
  ],
- "expected": 14.1,
- "actual": 18,
+ "expected": 24.5,
+ "actual": 29,
  "top10": [
+  {
+   "name": "Shai Gilgeous-Alexander",
+   "team": "OKC",
+   "opp": "MIA",
+   "prob": 0.9387,
+   "rank": 1,
+   "pts": 40,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Luka Doncic",
+   "team": "LAL",
+   "opp": "NOP",
+   "prob": 0.9336,
+   "rank": 2,
+   "pts": 36,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Victor Wembanyama",
+   "team": "SAS",
+   "opp": "CHA",
+   "prob": 0.9021,
+   "rank": 3,
+   "pts": 31,
+   "hit": true,
+   "mood": null
+  },
   {
    "name": "Devin Booker",
    "team": "PHX",
-   "opp": "PHI",
-   "prob": 0.8292,
-   "rank": 1,
-   "pts": 36,
+   "opp": "NYK",
+   "prob": 0.8892,
+   "rank": 4,
+   "pts": 37,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Donovan Mitchell",
+   "team": "CLE",
+   "opp": "LAC",
+   "prob": 0.7932,
+   "rank": 5,
+   "pts": 42,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Jamal Murray",
+   "team": "DEN",
+   "opp": "MIN",
+   "prob": 0.7878,
+   "rank": 6,
+   "pts": 32,
+   "hit": true,
+   "mood": null
+  },
+  {
+   "name": "Nikola Jokic",
+   "team": "DEN",
+   "opp": "MIN",
+   "prob": 0.7737,
+   "rank": 7,
+   "pts": 19,
+   "hit": false,
+   "mood": null
+  },
+  {
+   "name": "Darius Acuff Jr.",
+   "team": "SAC",
+   "opp": "BKN",
+   "prob": 0.7702,
+   "rank": 8,
+   "pts": 25,
    "hit": true,
    "mood": null
   },
   {
    "name": "Jalen Brunson",
    "team": "NYK",
-   "opp": "UTA",
-   "prob": 0.8027,
-   "rank": 2,
-   "pts": 23,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Jayson Tatum",
-   "team": "BOS",
-   "opp": "CHI",
-   "prob": 0.7904,
-   "rank": 3,
-   "pts": 24,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Tyrese Maxey",
-   "team": "PHI",
    "opp": "PHX",
-   "prob": 0.5889,
-   "rank": 5,
-   "pts": 34,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Zion Williamson",
-   "team": "NOP",
-   "opp": "DET",
-   "prob": 0.5872,
-   "rank": 6,
-   "pts": 17,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "Alperen Sengun",
-   "team": "HOU",
-   "opp": "GSW",
-   "prob": 0.5866,
-   "rank": 7,
-   "pts": 17,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "AJ Dybantsa",
-   "team": "WAS",
-   "opp": "TOR",
-   "prob": 0.5417,
-   "rank": 8,
-   "pts": 19,
-   "hit": false,
-   "mood": null
-  },
-  {
-   "name": "RJ Barrett",
-   "team": "TOR",
-   "opp": "WAS",
-   "prob": 0.5341,
+   "prob": 0.737,
    "rank": 9,
-   "pts": 35,
-   "hit": true,
-   "mood": null
-  },
-  {
-   "name": "Lauri Markkanen",
-   "team": "UTA",
-   "opp": "NYK",
-   "prob": 0.5172,
-   "rank": 10,
    "pts": 24,
    "hit": true,
    "mood": null
   },
   {
-   "name": "Trae Young",
-   "team": "WAS",
-   "opp": "TOR",
-   "prob": 0.5139,
-   "rank": 11,
-   "pts": 17,
-   "hit": false,
+   "name": "Giannis Antetokounmpo",
+   "team": "MIA",
+   "opp": "OKC",
+   "prob": 0.7259,
+   "rank": 10,
+   "pts": 27,
+   "hit": true,
    "mood": null
   }
  ],
- "top10_hits": 6,
+ "top10_hits": 9,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Devin Booker",
-     "team": "PHX",
-     "prob": 0.8292,
-     "pts": 36,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9387,
+     "pts": 40,
      "scored": true
     }
    ],
-   "prob": 0.8292,
+   "prob": 0.9387,
    "passed": true
   },
   "Duo": {
    "players": [
     {
-     "name": "Devin Booker",
-     "team": "PHX",
-     "prob": 0.8292,
-     "pts": 36,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9387,
+     "pts": 40,
      "scored": true
     },
     {
-     "name": "Jalen Brunson",
-     "team": "NYK",
-     "prob": 0.8027,
-     "pts": 23,
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9336,
+     "pts": 36,
      "scored": true
     }
    ],
-   "prob": 0.6656,
+   "prob": 0.8764,
    "passed": true
   },
   "Trio": {
    "players": [
     {
-     "name": "Devin Booker",
-     "team": "PHX",
-     "prob": 0.8292,
+     "name": "Shai Gilgeous-Alexander",
+     "team": "OKC",
+     "prob": 0.9387,
+     "pts": 40,
+     "scored": true
+    },
+    {
+     "name": "Luka Doncic",
+     "team": "LAL",
+     "prob": 0.9336,
      "pts": 36,
      "scored": true
     },
     {
-     "name": "Jalen Brunson",
-     "team": "NYK",
-     "prob": 0.8027,
-     "pts": 23,
-     "scored": true
-    },
-    {
-     "name": "Jayson Tatum",
-     "team": "BOS",
-     "prob": 0.7904,
-     "pts": 24,
+     "name": "Victor Wembanyama",
+     "team": "SAS",
+     "prob": 0.9021,
+     "pts": 31,
      "scored": true
     }
    ],
-   "prob": 0.5261,
+   "prob": 0.7906,
    "passed": true
   }
  },
  "surprises": [
   {
-   "name": "Svi Mykhailiuk",
-   "team": "UTA",
-   "opp": "NYK",
-   "prob": 0.0121,
-   "rank": 80,
-   "pts": 23,
+   "name": "Yanic Konan Niederhauser",
+   "team": "LAC",
+   "opp": "CLE",
+   "prob": 0.0058,
+   "rank": 144,
+   "pts": 21,
    "hit": true,
    "mood": null
   },
   {
    "name": "Bennedict Mathurin",
    "team": "NOP",
-   "opp": "DET",
-   "prob": 0.0127,
-   "rank": 79,
+   "opp": "LAL",
+   "prob": 0.0124,
+   "rank": 119,
    "pts": 20,
    "hit": true,
    "mood": "cold"
   },
   {
-   "name": "Jabari Smith Jr.",
-   "team": "HOU",
-   "opp": "GSW",
-   "prob": 0.0876,
-   "rank": 44,
-   "pts": 28,
+   "name": "Derik Queen",
+   "team": "NOP",
+   "opp": "LAL",
+   "prob": 0.019,
+   "rank": 109,
+   "pts": 20,
    "hit": true,
    "mood": null
   }
  ],
  "hot": {
-  "n": 7,
-  "scored": 0,
-  "expected": 0.4
+  "n": 23,
+  "scored": 2,
+  "expected": 1.0
  },
  "cold": {
-  "n": 14,
+  "n": 24,
   "scored": 1,
-  "expected": 0.4
+  "expected": 0.2
  },
  "history": [
-  {
-   "date": "2026-12-16",
-   "top10_hits": 7,
-   "solo": true
-  },
   {
    "date": "2026-12-17",
    "top10_hits": 8,
@@ -307,6 +314,11 @@
   {
    "date": "2026-12-30",
    "top10_hits": 6,
+   "solo": true
+  },
+  {
+   "date": "2026-12-31",
+   "top10_hits": 9,
    "solo": true
   }
  ]
