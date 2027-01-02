@@ -1,236 +1,219 @@
 {
- "date": "2026-12-31",
+ "date": "2027-01-01",
  "stage": "final",
  "games": [
   {
-   "away": "PIT",
-   "home": "OTT"
+   "away": "FLA",
+   "home": "NSH"
   },
   {
-   "away": "CAR",
-   "home": "DET"
+   "away": "BOS",
+   "home": "CHI"
   },
   {
-   "away": "MTL",
-   "home": "TBL"
+   "away": "NJD",
+   "home": "ANA"
   },
   {
-   "away": "WSH",
-   "home": "CBJ"
+   "away": "PHI",
+   "home": "SJS"
   },
   {
-   "away": "STL",
-   "home": "VGK"
-  },
-  {
-   "away": "COL",
-   "home": "UTA"
-  },
-  {
-   "away": "WPG",
-   "home": "CGY"
-  },
-  {
-   "away": "NYR",
-   "home": "DAL"
+   "away": "MIN",
+   "home": "PIT"
   }
  ],
- "expected": 43.6,
- "actual": 47,
+ "expected": 27.8,
+ "actual": 21,
  "top10": [
   {
-   "name": "Kyle Connor",
-   "team": "WPG",
-   "opp": "CGY",
-   "prob": 0.4273,
+   "name": "Matt Boldy",
+   "team": "MIN",
+   "opp": "PIT",
+   "prob": 0.4071,
    "rank": 1,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Wyatt Johnston",
-   "team": "DAL",
-   "opp": "NYR",
-   "prob": 0.4038,
+   "name": "Jack Hughes",
+   "team": "NJD",
+   "opp": "ANA",
+   "prob": 0.3919,
    "rank": 2,
-   "goals": 2,
-   "mood": "hot"
+   "goals": 0,
+   "mood": null
   },
   {
-   "name": "Nathan MacKinnon",
-   "team": "COL",
-   "opp": "UTA",
-   "prob": 0.386,
+   "name": "Kirill Kaprizov",
+   "team": "MIN",
+   "opp": "PIT",
+   "prob": 0.39,
    "rank": 3,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Sebastian Aho",
-   "team": "CAR",
-   "opp": "DET",
-   "prob": 0.3629,
+   "name": "Filip Forsberg",
+   "team": "NSH",
+   "opp": "FLA",
+   "prob": 0.3831,
    "rank": 4,
-   "goals": 1,
-   "mood": null
+   "goals": 0,
+   "mood": "hot"
   },
   {
-   "name": "Andrei Svechnikov",
-   "team": "CAR",
-   "opp": "DET",
-   "prob": 0.3435,
+   "name": "Cutter Gauthier",
+   "team": "ANA",
+   "opp": "NJD",
+   "prob": 0.3829,
    "rank": 5,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Dylan Guenther",
-   "team": "UTA",
-   "opp": "COL",
-   "prob": 0.3237,
+   "name": "Macklin Celebrini",
+   "team": "SJS",
+   "opp": "PHI",
+   "prob": 0.3751,
    "rank": 6,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Cole Caufield",
-   "team": "MTL",
-   "opp": "TBL",
-   "prob": 0.3213,
+   "name": "Sam Reinhart",
+   "team": "FLA",
+   "opp": "NSH",
+   "prob": 0.3595,
    "rank": 7,
-   "goals": 1,
-   "mood": null
+   "goals": 0,
+   "mood": "hot"
   },
   {
-   "name": "Artturi Lehkonen",
-   "team": "COL",
-   "opp": "UTA",
-   "prob": 0.3193,
+   "name": "Beckett Sennecke",
+   "team": "ANA",
+   "opp": "NJD",
+   "prob": 0.3347,
    "rank": 8,
    "goals": 0,
    "mood": null
   },
   {
-   "name": "Mitch Marner",
-   "team": "VGK",
-   "opp": "STL",
-   "prob": 0.3183,
+   "name": "Joel Eriksson Ek",
+   "team": "MIN",
+   "opp": "PIT",
+   "prob": 0.3318,
    "rank": 9,
-   "goals": 1,
+   "goals": 0,
    "mood": null
   },
   {
-   "name": "Tim Sttzle",
-   "team": "OTT",
-   "opp": "PIT",
-   "prob": 0.3176,
+   "name": "David Pastrnak",
+   "team": "BOS",
+   "opp": "CHI",
+   "prob": 0.3308,
    "rank": 10,
    "goals": 0,
    "mood": null
   }
  ],
- "top10_hits": 4,
+ "top10_hits": 0,
  "tickets": {
   "Solo": {
    "players": [
     {
-     "name": "Kyle Connor",
-     "team": "WPG",
-     "prob": 0.4273,
+     "name": "Matt Boldy",
+     "team": "MIN",
+     "prob": 0.4071,
      "scored": false
     }
    ],
-   "prob": 0.4273,
+   "prob": 0.4071,
    "passed": false
   },
   "Duo": {
    "players": [
     {
-     "name": "Kyle Connor",
-     "team": "WPG",
-     "prob": 0.4273,
+     "name": "Matt Boldy",
+     "team": "MIN",
+     "prob": 0.4071,
      "scored": false
     },
     {
-     "name": "Wyatt Johnston",
-     "team": "DAL",
-     "prob": 0.4038,
-     "scored": true
+     "name": "Jack Hughes",
+     "team": "NJD",
+     "prob": 0.3919,
+     "scored": false
     }
    ],
-   "prob": 0.1725,
+   "prob": 0.1595,
    "passed": false
   },
   "Trio": {
    "players": [
     {
-     "name": "Kyle Connor",
-     "team": "WPG",
-     "prob": 0.4273,
+     "name": "Matt Boldy",
+     "team": "MIN",
+     "prob": 0.4071,
      "scored": false
     },
     {
-     "name": "Wyatt Johnston",
-     "team": "DAL",
-     "prob": 0.4038,
-     "scored": true
+     "name": "Jack Hughes",
+     "team": "NJD",
+     "prob": 0.3919,
+     "scored": false
     },
     {
-     "name": "Nathan MacKinnon",
-     "team": "COL",
-     "prob": 0.386,
+     "name": "Filip Forsberg",
+     "team": "NSH",
+     "prob": 0.3831,
      "scored": false
     }
    ],
-   "prob": 0.0666,
+   "prob": 0.0611,
    "passed": false
   }
  },
  "surprises": [
   {
-   "name": "Spencer Stastney",
-   "team": "PIT",
-   "opp": "OTT",
-   "prob": 0.0426,
-   "rank": 278,
+   "name": "Frederic Brunet",
+   "team": "BOS",
+   "opp": "CHI",
+   "prob": 0.0647,
+   "rank": 150,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Anton Johansson",
-   "team": "DET",
-   "opp": "CAR",
-   "prob": 0.0435,
-   "rank": 275,
+   "name": "Jared Spurgeon",
+   "team": "MIN",
+   "opp": "PIT",
+   "prob": 0.0773,
+   "rank": 135,
    "goals": 1,
    "mood": null
   },
   {
-   "name": "Keegan Kolesar",
-   "team": "DET",
-   "opp": "CAR",
-   "prob": 0.0567,
-   "rank": 243,
+   "name": "Tristan Luneau",
+   "team": "ANA",
+   "opp": "NJD",
+   "prob": 0.101,
+   "rank": 117,
    "goals": 1,
    "mood": null
   }
  ],
  "hot": {
-  "n": 22,
-  "scored": 3,
-  "expected": 4.2
+  "n": 15,
+  "scored": 2,
+  "expected": 3.4
  },
  "cold": {
-  "n": 18,
-  "scored": 2,
-  "expected": 2.4
+  "n": 10,
+  "scored": 0,
+  "expected": 1.1
  },
  "history": [
-  {
-   "date": "2026-12-15",
-   "top10_hits": 2,
-   "solo": false
-  },
   {
    "date": "2026-12-16",
    "top10_hits": 3,
@@ -294,6 +277,11 @@
   {
    "date": "2026-12-31",
    "top10_hits": 4,
+   "solo": false
+  },
+  {
+   "date": "2027-01-01",
+   "top10_hits": 0,
    "solo": false
   }
  ]

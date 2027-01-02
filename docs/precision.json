@@ -58,62 +58,62 @@
   }
  },
  "last_night": {
-  "date": "2026-12-31",
+  "date": "2027-01-01",
   "top": [
    {
-    "name": "Kyle Connor",
-    "prob": 0.4273,
+    "name": "Matt Boldy",
+    "prob": 0.4071,
     "scored": false
    },
    {
-    "name": "Wyatt Johnston",
-    "prob": 0.4038,
-    "scored": true
-   },
-   {
-    "name": "Nathan MacKinnon",
-    "prob": 0.386,
+    "name": "Jack Hughes",
+    "prob": 0.3919,
     "scored": false
    },
    {
-    "name": "Sebastian Aho",
-    "prob": 0.3629,
-    "scored": true
+    "name": "Kirill Kaprizov",
+    "prob": 0.39,
+    "scored": false
    },
    {
-    "name": "Andrei Svechnikov",
-    "prob": 0.3435,
+    "name": "Filip Forsberg",
+    "prob": 0.3831,
+    "scored": false
+   },
+   {
+    "name": "Cutter Gauthier",
+    "prob": 0.3829,
     "scored": false
    }
   ]
  },
- "nights": 34,
- "n": 9638,
- "top10_hits": 3.91,
+ "nights": 35,
+ "n": 9818,
+ "top10_hits": 3.8,
  "calibration": [
   {
    "bin": "5–15 %",
    "pred": 0.097,
    "obs": 0.09,
-   "n": 4229
+   "n": 4317
   },
   {
    "bin": "15–25 %",
    "pred": 0.197,
    "obs": 0.192,
-   "n": 2751
+   "n": 2797
   },
   {
    "bin": "25–35 %",
    "pred": 0.287,
-   "obs": 0.285,
-   "n": 1293
+   "obs": 0.282,
+   "n": 1317
   },
   {
    "bin": "35–45 %",
    "pred": 0.384,
-   "obs": 0.407,
-   "n": 285
+   "obs": 0.397,
+   "n": 292
   }
  ]
 }
